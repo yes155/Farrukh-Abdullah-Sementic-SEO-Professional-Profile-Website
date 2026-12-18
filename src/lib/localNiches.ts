@@ -16,6 +16,7 @@ export const LOCAL_NICHES: Niche[] = [
     "eyebrow": "Local SEO consulting",
     "headline": "SEO for Dentists",
     "intro": "A new patient choosing a local practice needs treatment availability, actual office details, and a clear booking route. I review the website, business profile, and contact journey, then agree the work needed for the actual market.",
+    "metaDescription": "SEO for dentists in the USA: improve local search visibility, optimize your Google Business Profile, and attract qualified appointments. Request a review.",
     "deliverables": [
       "Service and intent map for routine care, emergency dentistry, implants",
       "Accurate business/profile and service-coverage review",
