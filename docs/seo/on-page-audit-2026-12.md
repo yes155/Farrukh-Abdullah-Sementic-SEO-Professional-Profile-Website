@@ -66,6 +66,53 @@ The current codebase has a stronger and more careful content foundation than som
 6. **Template and content model fixes:** improve location/industry differentiation only where verified information supports it; reconcile CMS/local editorial records.
 7. **QA and release:** validate build, metadata, canonicals, JSON-LD, links, rendered headings, and sitemap on preview before merging.
 
+## Google Search Console performance findings
+
+**Export supplied:** `farrukh.top-Performance-on-Search-2026-12-18.zip`  
+**Search type:** Web  
+**Date range in export:** 17 September–16 December 2026 (91 days)
+
+### Site-level baseline
+
+- Daily chart totals: **9 clicks, 2,187 impressions**, approximately **0.41% CTR**, and **42.51 average position** (impression-weighted from daily rows).
+- Device rows: desktop 1,531 impressions / 6 clicks; mobile 641 / 3; tablet 15 / 0. Mobile CTR is marginally higher, but the sample is small.
+- Country rows show the United States with 1,453 impressions and 2 clicks (0.14% CTR; average position 52), and Pakistan with 355 impressions and 2 clicks (0.56%; average position 26.37). Canada has 31 impressions and 1 click. The site is receiving international visibility, but US rankings are still mostly distant from page one.
+- Query export contains 107 rows and 1,522 impressions; page export contains 45 rows and 2,469 impressions. These dimension exports do not reconcile to the chart total, as is common with separately aggregated GSC tables and omitted/anonymized queries. Use the chart for the site-level baseline and the query/page tables for directional page-level prioritization, not additive accounting.
+
+### Highest-priority query/page opportunities
+
+| Priority | URL or query | GSC evidence | Interpretation and next action |
+|---|---|---|---|
+| P1 | `/about` | 423 impressions, 2 clicks, 0.47% CTR, average position 9.18 | Strongest page-level near-page-one opportunity by impressions. Check title/snippet and ensure the page clearly answers who Farrukh is, what he does, credentials/evidence, and how to engage. Query `abdullah farrukh` has 260 impressions at position 7.79, likely a major contributor; validate query-to-page association in GSC before editing. |
+| P1 | Homepage `/` | 202 impressions, 1 click, 0.50% CTR, average position 7.61 | Brand/consultant result appears on page one but attracts few clicks. Test title and description against the actual name/service intent; avoid stuffing industry phrases into homepage metadata. |
+| P1 | `/services/seo-for-fence-contractors` | 750 impressions, 0 clicks, 0% CTR, average position 65.81 | Largest visible service-page impression opportunity, but rankings are far back. Query cluster includes `fence contractor seo` (205 impressions, pos. 51.39), `fence company seo` (122, pos. 79.54), plus several close variants. Improve the page's distinct task coverage, proof, and internal links; do not treat snippet rewriting alone as a likely fix for position 50–80. |
+| P1 | `/services/seo-for-orthodontists` | 239 impressions, 0 clicks, average position 47.61 | Query `local seo for orthodontists` has 206 impressions at position 46.82. Align the page with orthodontic practice-specific local acquisition and operational realities; assess whether this market is a genuine commercial priority before investing heavily. |
+| P1 | `/locations/houston` | 198 impressions, 2 clicks, 1.01% CTR, average position 55.08 | Visibility exists but ranking is weak. Validate the page's unique purpose and actual Houston-market evidence. Do not add city/neighborhood text without substantiation. |
+| P2 | `/case-studies/south-seattle-womens-fitness` | 71 impressions, 0 clicks, average position 8.83 | Page-one visibility with no clicks. Review title/description for clear client type and project relevance, and ensure the result does not imply outcomes beyond the published evidence. Query variants for the business name appear at positions around 8. |
+| P2 | `/case-studies/reese-law-centre` | 43 impressions, 0 clicks, average position 10.19 | Near page one. Improve the snippet only after checking the exact query mix and page title/H1 alignment. |
+| P2 | `/case-studies/azuno` | 35 impressions, 0 clicks, average position 17.09 | Lower-volume opportunity; improve descriptive metadata and contextual links if the page remains a strategic proof asset. |
+| P2 | `/case-studies/armadillo-coffee-roasters` | 34 impressions, 0 clicks, average position 22.18 | Low volume; ensure title and opening explain the business and actual work clearly. |
+
+### Query intent observations
+
+- The name query `abdullah farrukh` dominates visible query impressions (260, position 7.79) and aligns with the About page's 423 impressions. This makes the About page a high-priority entity/brand landing page, not merely a biography.
+- The query `semantic seo expert in pakistan` has 5 impressions, 1 click, position 4.20. This is a small but relevant signal that the site can attract qualified branded/professional intent from Pakistan.
+- Fence-company/fence-contractor SEO queries form a cluster rather than separate page intents. Keep them mapped to one primary page; do not create multiple near-duplicate URLs for every wording variation.
+- Orthodontist queries similarly cluster around one industry page.
+- Several unrelated or noisy queries (including personal-name queries unrelated to the business and generic/garbled strings) appear in the export. Do not create content for these simply because they appear in GSC.
+
+### Revised implementation order based on actual performance
+
+1. **About page:** inspect the rendered title, description, H1, entity details, credentials, service links, and conversion path. Optimize for the consultant/entity searcher.
+2. **Homepage:** improve brand/service clarity and click appeal while preserving its role as the main consultant hub.
+3. **Fence contractor page:** review the complete page against the fence-contractor customer journey, add genuine evidence and task-specific detail, and strengthen links from Local SEO and relevant guides. Reassess after enough data accrues.
+4. **Orthodontist page:** validate commercial priority and unique content quality, then improve its practice-specific service explanation and proof.
+5. **Houston location page:** only retain/index as a priority if the service-market proposition is defensible and content provides real value beyond a city-name substitution.
+6. **Case-study snippets:** improve page titles/descriptions for the South Seattle Women's Fitness and Reese Law Centre pages, using accurate descriptions of the published work.
+7. **Re-measure:** compare the same pages and query groups after changes; do not judge impact from a few days of data.
+
+**Data caveat:** GSC average position is an aggregate across queries, locations, devices, and result appearances. It is not a fixed rank. The 91-day export is a small early-stage dataset; conclusions should be treated as prioritization signals, not proof of demand or conversions.
+
 ## Data needed for a complete prioritization
 
 - Google Search Console Performance export (last 3 months and last 16 months), including query, page, clicks, impressions, CTR, and average position.
