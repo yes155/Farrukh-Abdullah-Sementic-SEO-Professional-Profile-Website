@@ -2,25 +2,27 @@ import type { Metadata } from "next";
 import { getInsightsArticles } from "@/sanity/posts";
 import HomePageClient from "./HomePageClient";
 
+const pageTitle = "Semantic SEO & GEO Consultant | Farrukh Abdullah";
+const pageDescription =
+  "Farrukh Abdullah is a Semantic SEO and GEO consultant helping businesses improve content structure, local discovery, and AI-search visibility through practical implementation and measurement.";
+
 export const metadata: Metadata = {
-  title: "Semantic SEO & Local SEO Consultant",
-  description:
-    "Independent SEO consulting with Farrukh Abdullah: content architecture, local business information, implementation, and search visibility measurement.",
-  keywords:
-    "semantic seo consultant, generative engine optimization, national local seo consultant, local seo for plumbers, local seo for dentists, local seo for hvac, local seo for roofers, entity SEO, AI search optimization, map pack optimization, GEO consultant",
+  title: {
+    absolute: pageTitle,
+  },
+  description: pageDescription,
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Semantic SEO & Generative Engine Optimization (GEO) Consultant | Farrukh Abdullah",
-    description:
-      "Independent SEO consulting with Farrukh Abdullah: content architecture, local business information, implementation, and search visibility measurement.",
+    title: pageTitle,
+    description: pageDescription,
     url: "/",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Semantic SEO & Generative Engine Optimization (GEO) Consultant | Farrukh Abdullah",
-    description: "Independent SEO consulting: content planning, local search, implementation, and visibility measurement.",
+    title: pageTitle,
+    description: pageDescription,
   },
 };
 
