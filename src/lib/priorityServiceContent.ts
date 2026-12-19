@@ -109,6 +109,54 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
     measurementNote: 'Count unique projects, not repeated calls about the same fence. Separate installation, replacement, repair, gate, and commercial inquiries; compare qualified requests, site visits, estimates, and accepted jobs using the same reporting period.',
   },
   {
+    slug: 'seo-for-real-estate-agents',
+    journeyTitle: 'Connect property searches to the right agent, market page, and enquiry',
+    journeys: [
+      { search: 'real estate agent or realtor [city]', destination: 'An agent or office page with accurate credentials, genuine service areas, property focus, contact details, and a clear consultation route.', nextStep: 'A relevant buyer or seller consultation request.' },
+      { search: 'sell my house or home valuation [neighborhood]', destination: 'A seller-focused page explaining the agency relationship, valuation process, information needed, and next step without promising a sale price.', nextStep: 'A qualified seller or valuation enquiry.' },
+      { search: 'homes for sale [neighborhood] or [property type]', destination: 'A current listing or curated property-type page with accurate availability, useful filters, property details, and a viewing route.', nextStep: 'A property-specific question or viewing request.' },
+      { search: 'apartments or houses for rent [area]', destination: 'A rental page with current availability, tenancy criteria supplied by the business, and a clear tenant enquiry route.', nextStep: 'A qualified rental enquiry.' },
+      { search: 'commercial property for lease [city]', destination: 'A commercial property page that distinguishes offices, retail, industrial, and other spaces the agency actually represents.', nextStep: 'A commercial leasing enquiry with property requirements.' },
+      { search: 'property management [city]', destination: 'A landlord-facing page describing management scope, property types, owner reporting, and how to request a discussion.', nextStep: 'A landlord or property-management consultation.' },
+    ],
+    packages: [
+      { title: 'Audience and transaction map', detail: 'Separate buyer, seller, tenant, landlord, valuation, commercial, and property-management intent where the agency offers those services. Map each search group to the most useful agent, service, market, or listing destination. Avoid making every journey land on the same inventory page.' },
+      { title: 'Local expertise and agent trust', detail: 'Review agent and office profiles, genuine credentials, Google Business Profile eligibility, service areas, reviews, local citations, and contact details. Build neighborhood and building pages only where the agency has real market coverage and can contribute original local information.' },
+      { title: 'Listing architecture and technical control', detail: 'Audit listing templates, feed-generated duplicates, filters, pagination, canonical URLs, internal links, structured data, image performance, and sold or withdrawn inventory. Prioritize pages with unique value; control crawl waste from thin or near-identical listing URLs.' },
+      { title: 'Lead quality and pipeline measurement', detail: 'Track calls, forms, listing enquiries, valuation requests, viewing bookings, qualified opportunities, and completed transactions as separate stages. Connect landing pages and source data to the CRM where available; do not treat page views or raw contacts as closed business.' },
+    ],
+    publicExample: {
+      business: 'Tahwal Digital',
+      sources: [
+        { label: 'Tahwal Digital real estate SEO service', url: 'https://tahwal-digital.com/seo-services/real-estate/' },
+        { label: 'RealEstateCRM real estate SEO guide', url: 'https://realestatecrm.pk/real-estate-seo/' },
+        { label: 'Media Search Group real estate local SEO', url: 'https://www.mediasearchgroup.com/seo/real-estate/seo-services/local-seo/' },
+        { label: 'Google Search Central guidance on managing large sites', url: 'https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget' },
+      ],
+      observations: [
+        { observed: 'Tahwal Digital frames the opportunity around neighborhood, condo-building, and seller searches, while noting the strength of large listing portals for broad inventory queries.', application: 'Prioritize local expertise, agent pages, seller questions, and specialist markets instead of promising to displace major portals for broad city-wide inventory terms.' },
+        { observed: 'RealEstateCRM organizes the work around measurement, business profiles, technical audits, service and area pages, reviews, useful market content, and CRM outcomes.', application: 'Treat the website, local profile, and lead pipeline as one system. Record whether an organic contact becomes a qualified enquiry, viewing, valuation, or transaction.' },
+        { observed: 'Media Search Group identifies independent agents, brokerages, luxury specialists, rental agents, and property managers as different audiences for local SEO.', application: 'Use the client\'s actual business model and property focus to choose page types and enquiry actions. Do not assume every agency handles sales, rentals, commercial property, and management.' },
+        { observed: 'Google Search Central documents how faceted navigation and URL variations can create large crawl spaces on sites with filters.', application: 'Inspect listing filters, sort parameters, pagination, canonicalization, and indexation before expanding location or inventory pages. The correct controls depend on the site and its search value.' },
+      ],
+    },
+    brief: {
+      title: 'Neighborhood real estate service page brief',
+      path: '/markets/neighborhood-property-guidance',
+      task: 'Help a buyer or seller understand the agency\'s genuine coverage and property expertise in one neighborhood, verify the relevant agent or office, review useful local context, and take an appropriate next step.',
+      headings: ['Property services and property types represented in the area', 'Meet the agent or team responsible for this market', 'Current and recently represented properties where publication is authorised', 'Neighborhood facts with dated, attributable sources', 'Buyer, seller, and valuation process relevant to this market', 'Frequently asked questions grounded in actual agency practice', 'Contact the local team or request a property consultation'],
+      evidence: ['Confirmed service coverage and agent responsibility for the area', 'Current listings with permission, accurate availability, and canonical destinations', 'Dated local market data with named sources and clear definitions', 'Genuine property photography and transaction examples approved for publication', 'Working contact and CRM attribution for the relevant enquiry type'],
+      acceptance: ['The page serves a real market and contains useful information not duplicated across other areas.', 'Agent identity, credentials, office details, and coverage are verified.', 'Market data and property availability have sources and dates.', 'Listing and filter URLs do not create uncontrolled duplicate indexable pages.', 'The contact action matches the buyer, seller, tenant, or landlord journey.'],
+    },
+    measurement: [
+      { stage: 'Initial interest', record: 'Organic landing pages, listing views, call clicks, and successful form submissions by intent.', meaning: 'An interaction or raw contact, not yet a qualified opportunity.' },
+      { stage: 'Qualified enquiry', record: 'Buyer, seller, rental, valuation, or landlord enquiries accepted by the agency.', meaning: 'A contact matching the agency\'s service, property type, and actual market.' },
+      { stage: 'Viewing or valuation', record: 'Confirmed property viewings, listing appointments, or valuation consultations in the CRM.', meaning: 'A substantive sales step, not a completed transaction.' },
+      { stage: 'Completed business', record: 'Transactions or management agreements attributed to the original enquiry where reliable records permit.', meaning: 'A business outcome distinct from rankings, traffic, and lead volume.' },
+    ],
+    measurementNote: 'Deduplicate repeat enquiries about the same person and property. Report buyers, sellers, rentals, commercial enquiries, and management leads separately. Distinguish listing engagement and booked viewings from accepted instructions and completed transactions.',
+  },
+  {
     slug: 'seo-for-landscapers',
     journeyTitle: 'Connect landscaping searches to the right service and estimate path',
     journeys: [
