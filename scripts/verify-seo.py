@@ -46,7 +46,7 @@ def run(base):
  assert len(paths)==len(set(paths)),'Duplicate sitemap URLs'
  modification_dates={urllib.parse.urlparse(e['loc']).path:e['lastmod'] for e in entries}
  assert modification_dates['/evidence'].startswith('2026-10-29')
- assert modification_dates['/services/seo-for-electricians'].startswith('2026-10-28')
+ assert modification_dates['/services/seo-for-electricians'].startswith('2026-12-19')
  assert modification_dates['/services/seo-for-fence-contractors'].startswith('2026-12-19')
  assert modification_dates['/about'].startswith('2026-10-29')
  results={}
@@ -113,7 +113,7 @@ def run(base):
  electrician=results[electrician_path]
  detail_headings={'Electrician SEO audit checklist','How I choose SEO keywords for electricians','Electrician SEO cost: compare the scope first','When does electrician SEO break even?'}
  assert detail_headings<={text for _,text in electrician.headings},'Missing approved electrician buyer information'
- assert '2026-10-28' in electrician.times,'Visible electrician revision date differs from sitemap'
+ assert '2026-12-19' in electrician.times,'Visible electrician revision date differs from sitemap'
  electrician_text=' '.join(' '.join(electrician.dom_text).split())
  assert 'Illustrative business example' in electrician_text and 'not my fees or a client result' in electrician_text,'Financial example could be mistaken for pricing or client evidence'
  assert {'electrician-inquiry','electrician-sample-audit','electrician-wireframe-caption','electrician-campaign','electrician-revenue','electrician-directCost'}<=electrician.ids,'Missing accessible inquiry, sample, or calculator'
