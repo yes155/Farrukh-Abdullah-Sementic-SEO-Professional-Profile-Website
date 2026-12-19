@@ -135,10 +135,10 @@ def run(base):
  landscaper_text=' '.join(' '.join(landscaper.dom_text).split()).lower()
  assert '2026-12-19' in landscaper.times,'Landscaper page visible revision date differs from sitemap'
  assert 'Connect landscaping searches to the right service and estimate path' in landscaper_headings,'Missing landscaping search journeys'
- assert 'separate recurring routes from project work' in landscaper_text,'Missing recurring versus project-led service distinction'
- assert 'Make local and seasonal relevance real' in landscaper_text,'Missing local and seasonal planning'
+ assert 'separate recurring lawn care and grounds maintenance from design' in landscaper_text,'Missing visible recurring versus project-led service distinction'
+ assert 'local content calendar' in landscaper_text,'Missing visible local and seasonal planning'
  assert 'recurring maintenance' in landscaper_text and 'one-time design' in landscaper_text,'Missing landscaping buyer intent distinctions'
- assert 'town-name swaps' in landscaper_text,'Missing location-page quality guardrail'
+ assert 'swapped place names' in landscaper_text,'Missing visible location-page quality guardrail'
  assert 'U.S. Lawns commercial landscaping services' in landscaper_text,'Missing public business source walkthrough'
  assert 'commercial property' in landscaper_text and 'property walkthrough' in landscaper_text,'Missing commercial landscaping buyer journey'
  assert '2026-10-19' in results['/services/seo-for-dentists'].times,'Unchanged service revision date was advanced'
