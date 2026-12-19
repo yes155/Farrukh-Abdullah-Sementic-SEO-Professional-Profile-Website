@@ -333,20 +333,25 @@ export const LOCAL_NICHES: Niche[] = [
     "schemaType": "Electrician",
     "eyebrow": "Local SEO consulting",
     "headline": "SEO for Electricians",
-    "intro": "I help electrical contractors organize local search around the jobs they want to accept: emergency calls, panel upgrades, EV charger installations, and commercial work. The scope covers accurate service information, useful pages, and measurement of qualified inquiries.",
+    "intro": "I help electrical contractors organize local search around the jobs they actually want to accept, from urgent repairs to planned panel upgrades, EV charger installations, rewiring, lighting, generators, and commercial projects. The scope connects accurate service information, useful page architecture, local visibility, and qualified-inquiry measurement.",
     "deliverables": [
-      "Electrical-service and coverage review",
-      "Distinct briefs for urgent and planned work",
-      "Qualified-call and booked-job measurement"
+      "Electrical-service taxonomy covering residential, commercial, urgent, and planned work",
+      "Service-area, Business Profile, licensing-evidence, and contact-route review",
+      "Distinct page briefs for high-value services such as panel upgrades, EV charging, rewiring, and generators where supported by the contractor",
+      "Qualified-call, estimate, and booked-job measurement with clear lead definitions"
     ],
     "strategies": [
       {
-        "title": "Plan around the buying decision",
-        "body": "Separate emergency call routing from planned upgrades. An EV charger page can explain inspection and quote steps without promising installation eligibility."
+        "title": "Organize pages around the job, not just the trade",
+        "body": "Separate emergency repairs from planned projects and commercial work when the customer task differs. Prioritize pages for services the contractor actually provides, such as panel upgrades, EV charger installation, rewiring, generators, and lighting. Do not create thin pages for every wording variation."
+      },
+      {
+        "title": "Make trust and coverage verifiable",
+        "body": "Surface contractor-approved licensing and qualification details, genuine project photographs, service availability, and the actual towns served. Keep safety, permit, rebate, and technical statements tied to current authoritative or contractor-approved evidence."
       },
       {
         "title": "Measure relevant inquiries",
-        "body": "Qualified calls and estimate requests, separated into urgent and planned work."
+        "body": "Separate emergency calls, planned estimates, commercial inquiries, and booked work. Treat phone-link clicks as interactions, then qualify actual calls by service fit and operating area."
       }
     ],
     "faqs": [
