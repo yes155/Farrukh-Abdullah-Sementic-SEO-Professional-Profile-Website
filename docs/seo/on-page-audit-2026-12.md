@@ -83,7 +83,7 @@ The current codebase has a stronger and more careful content foundation than som
 
 | Priority | URL or query | GSC evidence | Interpretation and next action |
 |---|---|---|---|
-| P1 | `/about` | 423 impressions, 2 clicks, 0.47% CTR, average position 9.18 | Strongest page-level near-page-one opportunity by impressions. Check title/snippet and ensure the page clearly answers who Farrukh is, what he does, credentials/evidence, and how to engage. Query `abdullah farrukh` has 260 impressions at position 7.79, likely a major contributor; validate query-to-page association in GSC before editing. |
+| P1 | `/about` | 423 impressions, 2 clicks, 0.47% CTR, average position 9.18 | Strongest page-level near-page-one opportunity by impressions. Check the page's actual query mix in GSC before treating this as brand traffic. Ensure the page accurately explains who Farrukh is, what he does, verified credentials/evidence, and how to engage. |
 | P1 | Homepage `/` | 202 impressions, 1 click, 0.50% CTR, average position 7.61 | Brand/consultant result appears on page one but attracts few clicks. Test title and description against the actual name/service intent; avoid stuffing industry phrases into homepage metadata. |
 | P1 | `/services/seo-for-fence-contractors` | 750 impressions, 0 clicks, 0% CTR, average position 65.81 | Largest visible service-page impression opportunity, but rankings are far back. Query cluster includes `fence contractor seo` (205 impressions, pos. 51.39), `fence company seo` (122, pos. 79.54), plus several close variants. Improve the page's distinct task coverage, proof, and internal links; do not treat snippet rewriting alone as a likely fix for position 50–80. |
 | P1 | `/services/seo-for-orthodontists` | 239 impressions, 0 clicks, average position 47.61 | Query `local seo for orthodontists` has 206 impressions at position 46.82. Align the page with orthodontic practice-specific local acquisition and operational realities; assess whether this market is a genuine commercial priority before investing heavily. |
@@ -95,15 +95,15 @@ The current codebase has a stronger and more careful content foundation than som
 
 ### Query intent observations
 
-- The name query `abdullah farrukh` dominates visible query impressions (260, position 7.79) and aligns with the About page's 423 impressions. This makes the About page a high-priority entity/brand landing page, not merely a biography.
+- The query `abdullah farrukh` has 260 impressions at average position 7.79, but the user has clarified that this refers to a different person. Exclude it from Farrukh Abdullah's brand/entity opportunity analysis; do not attribute its impressions to this website's intended audience or use it to justify About-page optimization. The About page still has 423 page-level impressions, but its relevant query mix must be checked separately.
 - The query `semantic seo expert in pakistan` has 5 impressions, 1 click, position 4.20. This is a small but relevant signal that the site can attract qualified branded/professional intent from Pakistan.
 - Fence-company/fence-contractor SEO queries form a cluster rather than separate page intents. Keep them mapped to one primary page; do not create multiple near-duplicate URLs for every wording variation.
 - Orthodontist queries similarly cluster around one industry page.
-- Several unrelated or noisy queries (including personal-name queries unrelated to the business and generic/garbled strings) appear in the export. Do not create content for these simply because they appear in GSC.
+- The query `abdullah farrukh` refers to another person, as confirmed by the site owner, and must be excluded from this site's brand analysis. Other unrelated or noisy queries (including personal-name queries unrelated to the business and generic/garbled strings) should likewise not drive content creation.
 
 ### Revised implementation order based on actual performance
 
-1. **About page:** inspect the rendered title, description, H1, entity details, credentials, service links, and conversion path. Optimize for the consultant/entity searcher.
+1. **About page:** inspect the rendered title, description, H1, verified entity details, credentials, service links, and conversion path. Treat its 423 impressions as a page-level signal only; first identify the relevant query mix and exclude the unrelated `abdullah farrukh` query.
 2. **Homepage:** improve brand/service clarity and click appeal while preserving its role as the main consultant hub.
 3. **Fence contractor page:** review the complete page against the fence-contractor customer journey, add genuine evidence and task-specific detail, and strengthen links from Local SEO and relevant guides. Reassess after enough data accrues.
 4. **Orthodontist page:** validate commercial priority and unique content quality, then improve its practice-specific service explanation and proof.
