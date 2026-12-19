@@ -109,6 +109,54 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
     measurementNote: 'Count unique projects, not repeated calls about the same fence. Separate installation, replacement, repair, gate, and commercial inquiries; compare qualified requests, site visits, estimates, and accepted jobs using the same reporting period.',
   },
   {
+    slug: 'seo-for-landscapers',
+    journeyTitle: 'Connect landscaping searches to the right service and estimate path',
+    journeys: [
+      { search: 'lawn care or lawn maintenance [city]', destination: 'A recurring-service page that explains the work included, visit frequency, seasonal scope, and actual coverage.', nextStep: 'A request for a maintenance plan or recurring quote.' },
+      { search: 'landscape design or installation [city]', destination: 'A design-and-build page with the company\'s real process, project examples, site-assessment steps, and scope factors.', nextStep: 'A design consultation or site assessment request.' },
+      { search: 'patio, paver, or retaining wall contractor [city]', destination: 'A hardscaping page when the company offers the work, supported by relevant materials, project photographs, and estimate information.', nextStep: 'A project inquiry with enough detail to assess the property and scope.' },
+      { search: 'irrigation installation or repair [city]', destination: 'An irrigation page describing the installation, repair, or maintenance services the business actually provides.', nextStep: 'A service-specific assessment request.' },
+      { search: 'commercial landscape maintenance [city]', destination: 'A commercial page for property managers, HOAs, or facilities teams, with contract scope, property types, and communication expectations.', nextStep: 'A qualified commercial property or contract inquiry.' },
+      { search: 'seasonal cleanup or planting [city]', destination: 'A seasonal service page or useful guide timed to the local service calendar and linked to the relevant estimate route.', nextStep: 'A request for the seasonal service the crew can currently schedule.' },
+    ],
+    packages: [
+      { title: 'Service-line and customer map', detail: 'Separate recurring lawn care and grounds maintenance from design, installation, hardscaping, irrigation, and seasonal projects. Distinguish residential buyers from commercial property managers where the company serves both. Keep only the services the business confirms it provides; identify overlapping pages and genuine content gaps.' },
+      { title: 'Local visibility and seasonal planning', detail: 'Review Business Profile accuracy, categories, service descriptions, real coverage, reviews, project photos, and mobile contact paths. Build a local content calendar from the company\'s actual services and market seasonality, publishing useful pages before the relevant booking window rather than copying a national calendar.' },
+      { title: 'Project proof and inquiry measurement', detail: 'Connect service pages to genuine project galleries and case pages with accurate scope, materials, location context, and image permission. Define qualified estimate requests, booked site visits, accepted projects, and recurring contracts by service line using records the business can reliably share.' },
+    ],
+    publicExample: {
+      business: 'U.S. Lawns',
+      sources: [
+        { label: 'U.S. Lawns commercial landscaping services', url: 'https://uslawns.com/services/' },
+        { label: 'Savo Group landscaping SEO page', url: 'https://savogroup.com/seo-services/landscaping/' },
+        { label: 'Top SEO Agency landscaping SEO page', url: 'https://topseoagency.io/industries/landscaping-seo/' },
+        { label: 'Blume landscaping SEO page', url: 'https://blumeagency.com/services/seo/landscaping-seo/' },
+      ],
+      observations: [
+        { observed: 'U.S. Lawns separates landscape maintenance, landscape improvements, lawn care, irrigation, and multi-location services instead of presenting every job as one undifferentiated offer.', application: 'Map a landscaper\'s actual service lines to clear destinations. Recurring maintenance, irrigation, and enhancement work can answer different questions and should not be collapsed into one generic page when each has enough useful detail.' },
+        { observed: 'Its commercial service overview describes property owners and managers, customized maintenance programs, and a property walkthrough or local-team contact route.', application: 'A commercial landscaping journey should explain who the service is for, what property information is needed, and how a walkthrough or proposal is requested. Do not reuse a residential quote path if the business sells recurring commercial contracts.' },
+        { observed: 'Savo Group positions landscaping SEO around preparing before the busy season and discusses service pages, seasonal content, and project evidence.', application: 'Use the business\'s own calendar and local demand data to plan content ahead of relevant booking periods. Do not present one national spring or fall schedule as correct for every climate.' },
+        { observed: 'Top SEO Agency distinguishes recurring maintenance from one-time design and installation projects, and discusses project galleries, commercial contracts, and locally useful service-area pages.', application: 'Build separate content paths for recurring routes and higher-consideration projects. Location pages need genuine service coverage and local information, not just swapped place names.' },
+        { observed: 'Blume lists lawn care, design, hardscaping, irrigation, sod and planting, lighting, and commercial maintenance as distinct service categories.', application: 'Use this as a competitor taxonomy checklist, not a mandatory page list. Recommend a dedicated page only for services the client offers and can support with distinct customer information.' },
+      ],
+    },
+    brief: {
+      title: 'Commercial landscape maintenance page brief',
+      path: '/services/commercial-landscape-maintenance',
+      task: 'Help a property manager or facilities contact understand the grounds-maintenance scope the company can provide, what a site review covers, and how to request a proposal for a property it actually serves.',
+      headings: ['Commercial landscape maintenance and property types served', 'Maintenance scope and recurring service schedule', 'Lawn, planting, irrigation, and enhancement work included where offered', 'Property walkthrough and site-specific assessment', 'Seasonal planning and communication expectations', 'Relevant commercial project examples and references approved for publication', 'Request a property walkthrough or maintenance proposal'],
+      evidence: ['Business-confirmed commercial services, property types, and operating areas', 'Actual maintenance schedule options and proposal process', 'Genuine commercial project photographs with permission and accurate descriptions', 'Approved examples of reporting, site inspections, or account communication where available'],
+      acceptance: ['The page describes commercial work the company actually accepts.', 'The scope distinguishes recurring maintenance from one-time installation or enhancement work.', 'Service areas, schedules, and seasonal claims are verified with the business.', 'The page includes genuine project evidence or clearly identifies what evidence is still needed.', 'The contact route supports a property walkthrough or relevant proposal request.'],
+    },
+    measurement: [
+      { stage: 'Initial interest', record: 'Relevant phone-link clicks or successful form submissions.', meaning: 'An interaction, not yet a qualified opportunity.' },
+      { stage: 'Qualified estimate', record: 'Requests that match the company\'s accepted service, property type, and actual coverage.', meaning: 'A project or account the team can realistically assess.' },
+      { stage: 'Site visit or walkthrough', record: 'A confirmed property assessment in the business\'s scheduling records.', meaning: 'A scheduled sales step, not an accepted contract.' },
+      { stage: 'Accepted project or contract', record: 'An approved installation, maintenance agreement, or commercial contract linked to the inquiry where records permit.', meaning: 'A business outcome distinct from traffic, calls, and form volume.' },
+    ],
+    measurementNote: 'Deduplicate repeat contacts about the same property. Report recurring maintenance, one-time design/build, hardscaping, irrigation, and commercial opportunities separately where the business has reliable records. Compare the same service period and distinguish estimates from accepted work.',
+  },
+  {
     slug: 'seo-for-orthodontists',
     journeyTitle: 'Connect orthodontic searches to the right practice and consultation',
     journeys: [
