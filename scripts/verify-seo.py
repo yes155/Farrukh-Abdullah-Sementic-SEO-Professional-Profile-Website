@@ -92,6 +92,7 @@ def run(base):
   '/services/seo-for-fence-contractors':('Long Fence','Wood fence installation page brief','https://www.longfence.com/repair/','/fencing/wood-fence-installation'),
   '/services/seo-for-orthodontists':('Diamond Braces','Clear-aligner consultation page brief','https://www.diamondbraces.com/pages/free-virtual-consultation','/treatments/clear-aligner-consultation'),
   '/services/seo-for-landscapers':('U.S. Lawns','Commercial landscape maintenance page brief','https://uslawns.com/services/','/services/commercial-landscape-maintenance'),
+  '/services/seo-for-real-estate-agents':('Tahwal Digital','Neighborhood real estate service page brief','https://tahwal-digital.com/seo-services/real-estate/','/markets/neighborhood-property-guidance'),
  }
  for path,(business,brief,source,example_url) in priority.items():
   p=results[path];text=' '.join(' '.join(p.dom_text).split());headings=[text for _,text in p.headings]
@@ -130,6 +131,16 @@ def run(base):
  for source in ['https://www.longfence.com/residential/fence','https://www.longfence.com/residential/wood-fence','https://www.longfence.com/residential/vinyl-fence','https://www.longfence.com/repair/','https://www.longfence.com/free-estimate/']:
   assert any(href==source and main for href,main in fence_page.links),('Missing Long Fence public source',source)
  assert 'fence company seo' in fence_text.lower(),'Missing fence company SEO wording'
+ realestate=results['/services/seo-for-real-estate-agents']
+ realestate_headings={heading for _,heading in realestate.headings}
+ realestate_text=' '.join(' '.join(realestate.dom_text).split()).lower()
+ assert '2026-12-19' in realestate.times,'Real estate page visible revision date differs from sitemap'
+ assert 'Connect property searches to the right agent, market page, and enquiry' in realestate_headings,'Missing real estate search journeys'
+ assert 'buyer' in realestate_text and 'seller' in realestate_text and 'tenant' in realestate_text,'Missing distinct real estate audiences'
+ assert 'listing' in realestate_text and 'canonical' in realestate_text and 'filters' in realestate_text,'Missing listing architecture and indexation controls'
+ assert 'qualified enquiry' in realestate_text and 'completed transactions' in realestate_text,'Missing lead-quality measurement'
+ assert 'large listing portals' in realestate_text,'Missing realistic portal competition distinction'
+ assert '2026-10-19' in results['/services/seo-for-dentists'].times,'Unchanged service revision date was advanced'
  landscaper=results['/services/seo-for-landscapers']
  landscaper_headings={heading for _,heading in landscaper.headings}
  landscaper_text=' '.join(' '.join(landscaper.dom_text).split()).lower()
@@ -213,6 +224,6 @@ def run(base):
   except urllib.error.HTTPError as e:
    assert e.code in (301,308),(old,e.code)
    assert urllib.parse.urlparse(e.headers['Location']).path==new,(old,e.headers['Location'])
- print(json.dumps({'pages':len(paths),'articles':len(articles),'case_studies':len(cases),'workbook_evidence_and_links':'passed','public_work_sources_and_author_relationships':'2/2 pages','identity_graph_head_and_deduplication':f'{len(paths)}/{len(paths)}','ai_navigation_and_observation_template':'passed','crawler_policy_and_user_agent_responses':'3/3','faq_and_fragment_checks':'passed','priority_service_walkthroughs':'3/3','electrician_sections_and_revision_dates':'passed','primary_sources':'20/20','article_schema':'20/20','missing_routes':'3 paths × 2 user agents return 404','redirects':2,'status':'passed'},indent=2))
+ print(json.dumps({'pages':len(paths),'articles':len(articles),'case_studies':len(cases),'workbook_evidence_and_links':'passed','public_work_sources_and_author_relationships':'2/2 pages','identity_graph_head_and_deduplication':f'{len(paths)}/{len(paths)}','ai_navigation_and_observation_template':'passed','crawler_policy_and_user_agent_responses':'3/3','faq_and_fragment_checks':'passed','priority_service_walkthroughs':'4/4','electrician_sections_and_revision_dates':'passed','primary_sources':'20/20','article_schema':'20/20','missing_routes':'3 paths × 2 user agents return 404','redirects':2,'status':'passed'},indent=2))
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--base-url',default='http://127.0.0.1:4317');run(parser.parse_args().base_url.rstrip('/'))
