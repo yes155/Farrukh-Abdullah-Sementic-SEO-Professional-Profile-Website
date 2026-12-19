@@ -139,7 +139,7 @@ def run(base):
  assert 'local content calendar' in landscaper_text,'Missing visible local and seasonal planning'
  assert 'recurring maintenance' in landscaper_text and 'one-time design' in landscaper_text,'Missing landscaping buyer intent distinctions'
  assert 'swapped place names' in landscaper_text,'Missing visible location-page quality guardrail'
- assert 'U.S. Lawns commercial landscaping services' in landscaper_text,'Missing public business source walkthrough'
+ assert 'u.s. lawns commercial landscaping services' in landscaper_text,'Missing public business source walkthrough'
  assert 'commercial property' in landscaper_text and 'property walkthrough' in landscaper_text,'Missing commercial landscaping buyer journey'
  assert '2026-10-19' in results['/services/seo-for-dentists'].times,'Unchanged service revision date was advanced'
  planner=results['/tools/seo-project-planner']
