@@ -132,7 +132,7 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
       ],
     },
     brief: {
-      title: 'Adult clear-aligner consultation page brief',
+      title: 'Clear-aligner consultation page brief',
       path: '/treatments/clear-aligner-consultation',
       task: 'Help an adult researching clear aligners understand what the practice offers and how to request an individual consultation at the right office.',
       headings: ['Clear-aligner consultations at this practice', 'What the consultation involves', 'Questions to discuss with the orthodontist', 'Practice location and clinician information', 'Approved cost and payment information', 'Request a consultation'],
