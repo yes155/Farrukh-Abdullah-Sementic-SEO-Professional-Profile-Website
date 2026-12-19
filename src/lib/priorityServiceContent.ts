@@ -30,19 +30,25 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
     ],
     publicExample: {
       business: 'Mr. Electric',
-      sources: [{ label: 'EV charger installation page', url: 'https://mrelectric.com/residential/electric-vehicles/ev-charger-installation-replacement' }],
+      sources: [
+        { label: 'EV charger installation page', url: 'https://mrelectric.com/residential/electric-vehicles/ev-charger-installation-replacement' },
+        { label: 'Savo Group electrician SEO page', url: 'https://savogroup.com/seo-services/electricians/' },
+        { label: 'Creative Pixel Studios electrician SEO page', url: 'https://www.creativepixelstudios.com/services/electrician-seo' },
+      ],
       observations: [
         { observed: 'The public site has a dedicated EV charger installation page.', application: 'Give a planned installation its own useful explanation when it represents a distinct service and customer decision.' },
         { observed: 'Its navigation separates emergency work, charger installation, and charger repair.', application: 'Review whether each service leads to the appropriate response route, rather than sending every visitor through one generic page.' },
         { observed: 'The booking area requests a ZIP or postal code.', application: 'Use actual coverage when qualifying inquiries; a phone-link click alone does not establish that a caller is in the service area.' },
+        { observed: 'Savo Group structures its electrician page around urgent calls, planned upgrades, and smaller installation projects, then links those journeys to distinct service pages and lead measurement.', application: 'Make the page architecture reflect the electrical jobs the contractor wants and can deliver. Keep urgent and planned customer paths distinct.' },
+        { observed: 'Creative Pixel Studios gives separate examples for panel upgrades, EV charger installation, rewiring, lighting, and generators, and explains why customers search by job rather than only by trade.', application: 'Use an evidence-led service taxonomy. Recommend a dedicated page only where the service is offered and enough unique information is available.' },
       ],
     },
     brief: {
       title: 'EV charger installation page brief',
       path: '/services/ev-charger-installation',
       task: 'Help a homeowner understand the next assessment step and request an installation estimate from a business that serves the property.',
-      headings: ['Installation service and actual coverage', 'What the electrician needs to assess', 'How the visit and estimate work', 'Relevant completed work and installer credentials', 'Request an installation assessment'],
-      evidence: ['Contractor-approved service and qualification details', 'Genuine project photographs or an approved installation example', 'Actual estimate process and contact availability'],
+      headings: ['Installation service, customer type, and actual coverage', 'What the electrician needs to assess before quoting', 'Panel capacity and property details to confirm with the contractor', 'Permits, incentives, and technical requirements: link only to current verified sources', 'How the assessment, estimate, and installation process work', 'Relevant completed work and installer credentials', 'Request an installation assessment'],
+      evidence: ['Contractor-approved service, licensing, and qualification details', 'Genuine project photographs or an approved installation example', 'Actual estimate process and contact availability', 'Current utility, government, or manufacturer references for any incentive or technical claim'],
       acceptance: ['The page describes a service the contractor actually provides.', 'The contact route records the service requested and supports coverage checks.', 'Technical and safety claims are approved by the contractor.'],
     },
     measurement: [
