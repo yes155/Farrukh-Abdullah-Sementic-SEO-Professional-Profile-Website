@@ -21,7 +21,7 @@ export default function LocalNichePageClient({ niche }: { niche: Niche }) {
   const related = LOCAL_NICHES.filter(item => item.slug !== niche.slug && group.includes(item.slug)).slice(0, 3);
   return <EditorialLayout title={niche.headline} intro={niche.intro} path={`/services/${niche.slug}`} parent={{ name: 'Local SEO services', url: '/services/local-seo' }} attributes={['Business Profile review', 'Service-page planning', 'Inquiry measurement']} overview={{ title: 'Your project, in brief', items: niche.deliverables.slice(0, 3) }} action={{ label: 'Discuss your website', href: '/contact' }}>
     <JsonLd id="industry-service-schema" data={getServiceSchema(`/services/${niche.slug}`, niche.headline, niche.intro)} />
-    {workExample ? <IndustryWorkExample content={workExample} reviewed={niche.slug === 'seo-for-fence-contractors' ? '19 December 2026' : '19 October 2026'} /> : <>
+    {workExample ? <IndustryWorkExample content={workExample} reviewed={niche.slug === 'seo-for-fence-contractors' || niche.slug === 'seo-for-landscapers' ? '19 December 2026' : '19 October 2026'} /> : <>
     <ContentSection title="Start with the customer decision"><p>{niche.example}</p><p className="text-sm text-neutral-500">This example illustrates the planning approach for a {niche.singular.toLowerCase()}.</p></ContentSection>
     <div className="grid md:grid-cols-2 gap-6 lg:gap-8"><ContentSection title="Work we can prioritize"><ul className="list-disc pl-6 space-y-3">{niche.deliverables.map(item => <li key={item}>{item}</li>)}</ul></ContentSection><ContentSection title="What progress means"><p>{niche.measurement}</p><p>{niche.limitations}</p></ContentSection></div>
     </>}

@@ -559,27 +559,39 @@ export const LOCAL_NICHES: Niche[] = [
     "schemaType": "HomeAndConstructionBusiness",
     "eyebrow": "Local SEO consulting",
     "headline": "SEO for Landscapers",
-    "intro": "An installation project, regular maintenance request, and commercial contract require different scope and quote information. I review the website, business profile, and contact journey, then agree the work needed for the actual market.",
+    "intro": "Landscaping customers may be comparing recurring lawn and grounds maintenance, planning a one-time design or installation project, or sourcing a commercial property partner. I map the services a company actually provides to the right local search journeys, project evidence, and estimate or contract routes.",
     "deliverables": [
-      "Service and intent map for landscape installation, maintenance work, commercial contracts",
-      "Accurate business/profile and service-coverage review",
-      "Page briefs, useful internal links, and implementation responsibilities",
-      "Qualified site visits, quote requests, and accepted projects by service line."
+      "Service and buyer map for lawn care, landscape maintenance, design and installation, hardscaping, irrigation, and commercial grounds work where offered",
+      "Business Profile, real service-area coverage, seasonal information, and contact-route review",
+      "Page briefs connecting genuine project galleries, service details, and useful local information",
+      "Qualified estimate requests, site visits, accepted projects, and recurring-contract inquiries by service line."
     ],
     "strategies": [
       {
-        "title": "Plan around the buying decision",
-        "body": "Separate the work the team actually accepts. Use documented project scope, service radius, and inquiry qualification before expanding coverage."
+        "title": "Separate recurring routes from project work",
+        "body": "Lawn maintenance and commercial grounds contracts often involve repeat schedules and ongoing service, while design, patios, retaining walls, planting, and installation are project-led decisions. Map these to distinct pages only when the company offers the work and can provide useful, non-duplicated detail."
       },
       {
-        "title": "Measure relevant inquiries",
-        "body": "Qualified site visits, quote requests, and accepted projects by service line."
+        "title": "Make local and seasonal relevance real",
+        "body": "Align the Business Profile, service pages, and coverage information with the places crews actually serve. Plan useful seasonal pages ahead of local demand, and support project pages with genuine photographs, scope, materials, and location details that the company has permission to publish. Avoid town-name swaps and unsupported climate or plant claims."
+      },
+      {
+        "title": "Measure the work that can become a customer",
+        "body": "Separate calls and forms from qualified estimates, booked site visits, accepted installations, and recurring maintenance contracts. Report by service line and customer type when the business has reliable records."
       }
     ],
     "faqs": [
       {
         "q": "What makes SEO for landscapers different?",
-        "a": "An installation project, regular maintenance request, and commercial contract require different scope and quote information. Do not assume landscaping is easy to rank in every market; assess actual service-specific competition."
+        "a": "A homeowner looking for recurring lawn care has a different decision from a property owner planning a patio or a facilities manager sourcing grounds maintenance. Service pages, proof, and contact routes should reflect the work and customer types the company actually accepts."
+      },
+      {
+        "q": "Should every landscaping service and city have its own page?",
+        "a": "No. Create a separate service page when the business offers that service and there is enough distinct information to help the customer choose. Create a location page only when the company genuinely serves that area and can add useful local detail, not by replacing a city name in a template."
+      },
+      {
+        "q": "How can landscaping SEO account for seasonal demand?",
+        "a": "Review the business's actual service calendar and local search patterns, then prepare useful pages before the relevant booking period. Seasonal timing varies by climate, service, and market, so do not copy a generic national calendar."
       },
       {
         "q": "What does the initial review produce?",
@@ -593,7 +605,9 @@ export const LOCAL_NICHES: Niche[] = [
       }
     ],
     "focusKeywords": [
-      "seo for landscapers"
+      "seo for landscapers",
+      "landscaping SEO",
+      "SEO for lawn care companies"
     ],
     "relatedCities": [
       "austin"
@@ -601,9 +615,11 @@ export const LOCAL_NICHES: Niche[] = [
     "relatedInsight": "us-cities-local-seo-opportunity",
     "relatedCaseStudyPath": "/case-studies/local-seo-systems",
     "relatedCaseStudyName": "General local lead-generation portfolio",
-    "example": "Separate the work the team actually accepts. Use documented project scope, service radius, and inquiry qualification before expanding coverage.",
-    "measurement": "Qualified site visits, quote requests, and accepted projects by service line.",
-    "limitations": "Do not assume landscaping is easy to rank in every market; assess actual service-specific competition."
+    "example": "A company with recurring lawn and grounds maintenance plus one-time design and installation work needs separate customer journeys. A maintenance buyer compares schedules and service coverage; a project buyer wants relevant work examples, scope, and an estimate process.",
+    "measurement": "Qualified estimate requests, booked site visits, accepted installations, and recurring maintenance or commercial-contract inquiries, segmented by service line when records permit.",
+    "limitations": "Only recommend pages for services the company actually provides. Verify service areas, seasonal timing, project details, and any plant, soil, climate, licensing, or environmental claims with current business or local sources.",
+    "metaTitle": "SEO for Landscapers & Landscaping Companies | Farrukh Abdullah",
+    "metaDescription": "SEO for landscapers and lawn care companies: service-page planning, local visibility, seasonal search strategy, project proof, and qualified estimate tracking."
   },
   {
     "slug": "seo-for-orthodontists",

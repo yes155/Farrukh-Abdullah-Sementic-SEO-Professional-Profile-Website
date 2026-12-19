@@ -91,6 +91,7 @@ def run(base):
   '/services/seo-for-electricians':('Mr. Electric','EV charger installation page brief','https://mrelectric.com/residential/electric-vehicles/ev-charger-installation-replacement','/services/ev-charger-installation'),
   '/services/seo-for-fence-contractors':('Long Fence','Wood fence installation page brief','https://www.longfence.com/repair/','/fencing/wood-fence-installation'),
   '/services/seo-for-orthodontists':('Diamond Braces','Clear-aligner consultation page brief','https://www.diamondbraces.com/pages/free-virtual-consultation','/treatments/clear-aligner-consultation'),
+  '/services/seo-for-landscapers':('U.S. Lawns','Commercial landscape maintenance page brief','https://uslawns.com/services/','/services/commercial-landscape-maintenance'),
  }
  for path,(business,brief,source,example_url) in priority.items():
   p=results[path];text=' '.join(' '.join(p.dom_text).split());headings=[text for _,text in p.headings]
@@ -129,6 +130,17 @@ def run(base):
  for source in ['https://www.longfence.com/residential/fence','https://www.longfence.com/residential/wood-fence','https://www.longfence.com/residential/vinyl-fence','https://www.longfence.com/repair/','https://www.longfence.com/free-estimate/']:
   assert any(href==source and main for href,main in fence_page.links),('Missing Long Fence public source',source)
  assert 'fence company seo' in fence_text.lower(),'Missing fence company SEO wording'
+ landscaper=results['/services/seo-for-landscapers']
+ landscaper_headings={heading for _,heading in landscaper.headings}
+ landscaper_text=' '.join(' '.join(landscaper.dom_text).split()).lower()
+ assert '2026-12-19' in landscaper.times,'Landscaper page visible revision date differs from sitemap'
+ assert 'Connect landscaping searches to the right service and estimate path' in landscaper_headings,'Missing landscaping search journeys'
+ assert 'separate recurring lawn care and grounds maintenance from design' in landscaper_text,'Missing visible recurring versus project-led service distinction'
+ assert 'local content calendar' in landscaper_text,'Missing visible local and seasonal planning'
+ assert 'recurring maintenance' in landscaper_text and 'one-time design' in landscaper_text,'Missing landscaping buyer intent distinctions'
+ assert 'swapped place names' in landscaper_text,'Missing visible location-page quality guardrail'
+ assert 'u.s. lawns commercial landscaping services' in landscaper_text,'Missing public business source walkthrough'
+ assert 'commercial property' in landscaper_text and 'property walkthrough' in landscaper_text,'Missing commercial landscaping buyer journey'
  assert '2026-10-19' in results['/services/seo-for-dentists'].times,'Unchanged service revision date was advanced'
  planner=results['/tools/seo-project-planner']
  assert {'planner-website','planner-business','planner-goal'}<=planner.ids
