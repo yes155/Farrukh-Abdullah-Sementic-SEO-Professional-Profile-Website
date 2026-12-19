@@ -146,6 +146,7 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
       { stage: 'Consultation attended', record: 'An aggregate attendance count supplied by the practice.', meaning: 'A completed appointment; not a treatment-start or clinical-outcome claim.' },
     ],
     measurementNote: 'Agree definitions and reporting periods with the practice. Report aggregate counts only, distinguish booked from attended consultations, and do not pass patient identifiers, symptoms, treatment interests, or clinical details to advertising or analytics platforms.'
+  },
 ];
 
 export function getPriorityServiceContent(slug: string) {
