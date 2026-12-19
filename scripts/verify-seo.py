@@ -128,7 +128,7 @@ def run(base):
  assert 'Public-site walkthrough: Long Fence' in fence_headings,'Missing updated Long Fence walkthrough'
  for source in ['https://www.longfence.com/residential/fence','https://www.longfence.com/residential/wood-fence','https://www.longfence.com/residential/vinyl-fence','https://www.longfence.com/repair/','https://www.longfence.com/free-estimate/']:
   assert any(href==source and main for href,main in fence_page.links),('Missing Long Fence public source',source)
- assert 'fence company SEO' in fence_text.lower(),'Missing fence company SEO wording'
+ assert 'fence company seo' in fence_text.lower(),'Missing fence company SEO wording'
  assert '2026-10-19' in results['/services/seo-for-dentists'].times,'Unchanged service revision date was advanced'
  planner=results['/tools/seo-project-planner']
  assert {'planner-website','planner-business','planner-goal'}<=planner.ids
