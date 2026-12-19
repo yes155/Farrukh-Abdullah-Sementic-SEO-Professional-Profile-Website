@@ -1,23 +1,27 @@
 import type { Metadata } from "next";
 import AboutPageClient from "./AboutPageClient";
 
+const pageTitle = "Farrukh Abdullah | Semantic SEO & GEO Consultant";
+const pageDescription =
+  "Meet Farrukh Abdullah, a Faisalabad-based Semantic SEO and GEO consultant. Explore his professional background, training, research, published writing, and public project work.";
+
 export const metadata: Metadata = {
-  title: "About",
-  description:
-    "Meet Farrukh Abdullah, a Faisalabad-based SEO consultant. Explore his background, training, research deposit, published writing, and public implementation work.",
+  title: {
+    absolute: pageTitle,
+  },
+  description: pageDescription,
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: "About Farrukh Abdullah | Semantic SEO & GEO Strategist",
-    description:
-      "Meet Farrukh Abdullah, a Faisalabad-based SEO consultant. Explore his background, training, research deposit, published writing, and public implementation work.",
+    title: pageTitle,
+    description: pageDescription,
     url: "/about",
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Farrukh Abdullah | Semantic SEO & GEO Strategist",
-    description: "Meet Farrukh Abdullah, a Faisalabad-based SEO consultant. Explore his background, training, research deposit, published writing, and public implementation work.",
+    title: pageTitle,
+    description: pageDescription,
   },
 };
 
