@@ -47,7 +47,7 @@ def run(base):
  modification_dates={urllib.parse.urlparse(e['loc']).path:e['lastmod'] for e in entries}
  assert modification_dates['/evidence'].startswith('2026-10-29')
  assert modification_dates['/services/seo-for-electricians'].startswith('2026-10-28')
- assert modification_dates['/services/seo-for-fence-contractors'].startswith('2026-10-28')
+ assert modification_dates['/services/seo-for-fence-contractors'].startswith('2026-12-19')
  assert modification_dates['/about'].startswith('2026-10-29')
  results={}
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
@@ -120,6 +120,15 @@ def run(base):
  for path,p in results.items():
   if path!=electrician_path:
    assert not detail_headings.intersection(text for _,text in p.headings),(path,'Electrician-only additions leaked onto another page')
+ fence_page=results['/services/seo-for-fence-contractors']
+ fence_headings={heading for _,heading in fence_page.headings}
+ fence_text=' '.join(' '.join(fence_page.dom_text).split())
+ assert '2026-12-19' in fence_page.times,'Fence page visible revision date differs from sitemap'
+ assert 'Map fence searches to the right page and estimate path' in fence_headings,'Missing fence search-to-page map'
+ assert 'Public-site walkthrough: Long Fence' in fence_headings,'Missing updated Long Fence walkthrough'
+ for source in ['https://www.longfence.com/residential/fence','https://www.longfence.com/residential/wood-fence','https://www.longfence.com/residential/vinyl-fence','https://www.longfence.com/repair/','https://www.longfence.com/free-estimate/']:
+  assert any(href==source and main for href,main in fence_page.links),('Missing Long Fence public source',source)
+ assert 'fence company SEO' in fence_text.lower(),'Missing fence company SEO wording'
  assert '2026-10-19' in results['/services/seo-for-dentists'].times,'Unchanged service revision date was advanced'
  planner=results['/tools/seo-project-planner']
  assert {'planner-website','planner-business','planner-goal'}<=planner.ids
