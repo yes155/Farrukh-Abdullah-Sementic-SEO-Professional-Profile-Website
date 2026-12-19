@@ -10,6 +10,7 @@ const PAGE_UPDATES: Record<string, string> = {
   "/services/ai-seo-consulting": "2026-10-28",
   "/services/seo-for-electricians": "2026-12-19",
   "/services/seo-for-landscapers": "2026-12-19",
+  "/services/seo-for-real-estate-agents": "2026-12-19",
   "/services/seo-for-fence-contractors": "2026-12-19",
   "/services/seo-for-orthodontists": "2026-12-19",
 };
