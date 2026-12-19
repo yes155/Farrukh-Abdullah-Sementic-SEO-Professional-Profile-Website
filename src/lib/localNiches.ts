@@ -506,41 +506,59 @@ export const LOCAL_NICHES: Niche[] = [
     "schemaType": "RealEstateAgent",
     "eyebrow": "Local SEO consulting",
     "headline": "SEO for Real Estate Agents",
-    "intro": "A seller choosing representation needs different information from a buyer reviewing listings or neighborhoods. I review the website, business profile, and contact journey, then agree the work needed for the actual market.",
+    "intro": "A seller looking for an agent has a different decision from a buyer comparing homes, a renter checking availability, or an owner researching property management. I map the agency's actual services, markets, property inventory, and enquiry routes before planning pages that can attract and qualify the right search demand.",
     "deliverables": [
-      "Service and intent map for seller inquiries, buyer guidance, neighborhood information",
-      "Accurate business/profile and service-coverage review",
-      "Page briefs, useful internal links, and implementation responsibilities",
-      "Qualified buyer or seller inquiries and booked consultations."
+      "Search-intent map for buyers, sellers, renters, landlords, and property-management clients where served",
+      "Agent, office, and Google Business Profile review with accurate eligibility and service-area details",
+      "Neighborhood, property-type, listing, and market-guide architecture with duplicate and indexation controls",
+      "Qualified buyer, seller, rental, valuation, and viewing inquiries tracked through the agency's CRM where available."
     ],
     "strategies": [
       {
-        "title": "Plan around the buying decision",
-        "body": "Build useful market/service explanations from real agent expertise. US real-estate and estate-agency terminology share this offering."
+        "title": "Separate the property journeys",
+        "body": "Map seller representation and valuation, buyer search and viewing, rental enquiries, landlord services, and commercial property to distinct destinations when each is genuinely offered. Do not send every visitor to a generic listings page."
       },
       {
-        "title": "Measure relevant inquiries",
-        "body": "Qualified buyer or seller inquiries and booked consultations."
+        "title": "Compete where local expertise matters",
+        "body": "Large property portals often dominate broad inventory searches. An agency can build a more defensible role with accurate agent profiles, useful neighborhood and building information, specific service pages, original market knowledge, and current listings that add value beyond a syndicated feed."
+      },
+      {
+        "title": "Keep inventory and location pages useful",
+        "body": "Review listing freshness, canonical URLs, filters, pagination, structured data, image performance, and expired-property handling. Publish neighborhood pages only where the agency has real coverage and distinct local information; avoid thin town-name swaps and unsupported market claims."
+      },
+      {
+        "title": "Measure qualified property enquiries",
+        "body": "Separate listing views and contact clicks from qualified buyer or seller enquiries, valuation requests, viewing appointments, rental leads, and completed transactions. Connect organic landing pages to CRM stages where the business can share reliable records."
       }
     ],
     "faqs": [
       {
         "q": "What makes SEO for real estate agents different?",
-        "a": "A seller choosing representation needs different information from a buyer reviewing listings or neighborhoods. Market data and listing facts need dates and sources; do not imply an office or licensing jurisdiction that does not exist."
+        "a": "Real estate search is local, inventory-led, and split across different decisions. A seller, buyer, tenant, landlord, and commercial client need different information. Agent and office identity, listing freshness, neighborhood relevance, and enquiry tracking all affect the plan."
       },
       {
-        "q": "What does the initial review produce?",
-        "a": "A prioritized list of observed problems, recommended changes, required access, and a scope for implementation. Ranking and lead-volume outcomes are not guaranteed."
+        "q": "Can an independent real estate agent outrank property portals?",
+        "a": "Broad property-inventory searches are often dominated by large portals. An agent may have a better opportunity with genuine local expertise, agent-name searches, seller and valuation questions, specialist property types, and useful neighborhood information. No ranking is guaranteed."
+      },
+      {
+        "q": "Should every neighborhood have its own page?",
+        "a": "Only when the agency genuinely serves that area and can provide distinct, useful information such as local property types, market context, relevant listings, and service details. Replacing a place name in an otherwise identical page creates little value."
+      },
+      {
+        "q": "How should property listing pages be handled?",
+        "a": "Keep available listings accurate and useful, identify the source of syndicated data, manage duplicate URLs and filters, and give sold or withdrawn properties an intentional destination. The right treatment depends on inventory rights, site architecture, and whether a page still helps visitors."
       }
     ],
     "keywords": [
       {
         "question": "How is the work scoped and priced?",
-        "answer": "The proposal defines the pages, profiles, measurement, implementation responsibilities, and fees. It follows a review of the actual website and business rather than a universal monthly price."
+        "answer": "The proposal defines the priority markets, property and service page types, listing-system constraints, technical work, measurement, implementation responsibilities, and fees after reviewing the actual website and business."
       }
     ],
     "focusKeywords": [
-      "seo for real estate agents"
+      "seo for real estate agents",
+      "real estate agent SEO",
+      "real estate SEO"
     ],
     "relatedCities": [
       "dallas"
@@ -550,7 +568,9 @@ export const LOCAL_NICHES: Niche[] = [
     "relatedCaseStudyName": "General local lead-generation portfolio",
     "example": "Build useful market/service explanations from real agent expertise. US real-estate and estate-agency terminology share this offering.",
     "measurement": "Qualified buyer or seller inquiries and booked consultations.",
-    "limitations": "Market data and listing facts need dates and sources; do not imply an office or licensing jurisdiction that does not exist."
+    "limitations": "Market statistics, listing facts, agent credentials, licensing, and service coverage must be verified and dated. Do not imply a physical office, property inventory, or legal authority that does not exist.",
+    "metaTitle": "SEO for Real Estate Agents & Realtors | Farrukh Abdullah",
+    "metaDescription": "Real estate SEO for agents and agencies: local search, agent profiles, neighborhood pages, property listings, technical SEO, and qualified lead tracking."
   },
   {
     "slug": "seo-for-landscapers",
