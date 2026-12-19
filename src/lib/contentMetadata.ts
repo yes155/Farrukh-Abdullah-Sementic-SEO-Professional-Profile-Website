@@ -9,7 +9,7 @@ const PAGE_UPDATES: Record<string, string> = {
   "/services/semantic-seo": "2026-10-28",
   "/services/ai-seo-consulting": "2026-10-28",
   "/services/seo-for-electricians": "2026-10-28",
-  "/services/seo-for-fence-contractors": "2026-10-28",
+  "/services/seo-for-fence-contractors": "2026-12-19",
   "/services/seo-for-orthodontists": "2026-10-28",
 };
 export function getPageUpdated(path: string): string {
