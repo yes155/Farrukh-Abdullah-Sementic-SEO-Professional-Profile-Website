@@ -135,7 +135,7 @@ def run(base):
  landscaper_text=' '.join(' '.join(landscaper.dom_text).split()).lower()
  assert '2026-12-19' in landscaper.times,'Landscaper page visible revision date differs from sitemap'
  assert 'Connect landscaping searches to the right service and estimate path' in landscaper_headings,'Missing landscaping search journeys'
- assert 'Separate recurring routes from project work' in landscaper_text,'Missing recurring versus project-led service distinction'
+ assert 'separate recurring routes from project work' in landscaper_text,'Missing recurring versus project-led service distinction'
  assert 'Make local and seasonal relevance real' in landscaper_text,'Missing local and seasonal planning'
  assert 'recurring maintenance' in landscaper_text and 'one-time design' in landscaper_text,'Missing landscaping buyer intent distinctions'
  assert 'town-name swaps' in landscaper_text,'Missing location-page quality guardrail'
