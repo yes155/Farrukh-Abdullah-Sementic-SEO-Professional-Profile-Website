@@ -41,7 +41,7 @@ def run(base):
  status,xml=fetch('/sitemap.xml');assert status==200,status
  entries=[{c.tag.split('}')[-1]:c.text for c in e} for e in ET.fromstring(xml)]
  paths=[urllib.parse.urlparse(e['loc']).path for e in entries]
- assert len(paths)==68,(len(paths),'66 existing pages plus evidence and audit workbook')
+ assert len(paths)==69,(len(paths),'68 existing pages plus real estate service and audit workbook')
  assert all(e.get('lastmod') for e in entries),'Missing content modification dates'
  assert len(paths)==len(set(paths)),'Duplicate sitemap URLs'
  modification_dates={urllib.parse.urlparse(e['loc']).path:e['lastmod'] for e in entries}
