@@ -607,20 +607,21 @@ export const LOCAL_NICHES: Niche[] = [
     "schemaType": "Dentist",
     "eyebrow": "Local SEO consulting",
     "headline": "SEO for Orthodontists",
-    "intro": "I help orthodontic practices connect local discovery and treatment research to a clear consultation route. The work reviews practice information, braces and clear-aligner page purposes, clinician evidence, and how appointment inquiries become confirmed bookings.",
+    "intro": "SEO for orthodontists should connect local practice discovery and treatment research to a clear consultation route. I review each real office, clinician and treatment information, parent and adult search journeys, and how appointment inquiries become confirmed bookings.");
     "deliverables": [
-      "Practice and treatment-page review",
-      "Consultation briefs with practice approval",
-      "Aggregate booking-quality measurement"
+      "Orthodontic local SEO and Google Business Profile review for actual practice locations",
+      "Treatment-page and patient-journey architecture for services the practice offers",
+      "Practice-approved content briefs covering clinician, cost, and payment facts",
+      "Aggregate consultation inquiry, booking, and attendance measurement"
     ],
     "strategies": [
       {
         "title": "Plan around the buying decision",
-        "body": "Separate consultation questions from general dental care. Describe braces, aligners, and financing only from practice-approved material, then connect to the correct booking route."
+        "body": "Separate parent, teen, and adult questions where the practice serves those groups. Map braces, clear aligners, early evaluations, retainers, and payment topics to distinct pages only when each can answer a genuinely different question. Link each page to the right office and consultation route."
       },
       {
         "title": "Measure relevant inquiries",
-        "body": "Relevant consultation requests, bookings, and attended appointments if aggregate data is available."
+        "body": "Review aggregate consultation inquiries, relevant requests, confirmed bookings, and attended appointments as separate stages. Keep patient identifiers and health information out of analytics events."
       }
     ],
     "faqs": [
@@ -659,8 +660,8 @@ export const LOCAL_NICHES: Niche[] = [
     "example": "Separate consultation questions from general dental care. Describe braces, aligners, and financing only from practice-approved material, then connect to the correct booking route.",
     "measurement": "Relevant consultation requests, bookings, and attended appointments if aggregate data is available.",
     "limitations": "Do not promise treatment eligibility, financing approval, clinical outcomes, or acquisition results from another industry.",
-    "metaTitle": "Local SEO for Orthodontists: Consultation Journeys",
-    "metaDescription": "Local SEO for orthodontic practices: treatment-page planning, accurate practice information, consultation routes, and booking-quality measurement. View example briefs."
+    "metaTitle": "Orthodontist SEO: Local Visibility & Consultations",
+    "metaDescription": "Orthodontist SEO for local practices: Google Business Profile, treatment-page planning, accurate office information, consultation paths, and booking measurement."
   },
   {
     "slug": "seo-for-dermatologists",
