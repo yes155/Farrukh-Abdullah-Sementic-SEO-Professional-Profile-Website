@@ -722,20 +722,25 @@ export const LOCAL_NICHES: Niche[] = [
     "schemaType": "HomeAndConstructionBusiness",
     "eyebrow": "Local SEO consulting",
     "headline": "SEO for Fence Contractors",
-    "intro": "I help fence contractors connect material research, installation questions, and repair searches to the right estimate process. The work starts with the fencing services you actually offer, your project evidence, and the areas your team can serve.",
+    "intro": "I help fence companies and fencing contractors connect searches for installation, replacement, repair, and gate work to useful service pages and the right estimate route. The work starts with the services you actually offer, genuine project evidence, and the areas your team can serve.",
     "deliverables": [
-      "Material, installation, and repair page map",
-      "Project-led content and implementation briefs",
-      "Qualified estimates and accepted-job tracking"
+      "Google Business Profile and local-presence review covering actual services, categories, coverage, reviews, and project photos",
+      "Query-to-page map for installation, replacement, repairs, gates, and material-specific searches",
+      "Project-led content briefs, internal links, and technical/on-page priorities",
+      "Estimate-path review and measurement of qualified projects, site visits, and accepted jobs"
     ],
     "strategies": [
       {
-        "title": "Plan around the buying decision",
-        "body": "Separate material explanations from installation and repair quote routes. Show genuine project photographs, actual coverage, and the site-visit/estimate process."
+        "title": "Map the job, not just the keyword",
+        "body": "Separate a homeowner comparing wood or vinyl from someone who needs a damaged fence repaired, a gate installed, or a commercial perimeter project quoted. Keep close wording variants on one page when they express the same task."
       },
       {
-        "title": "Measure relevant inquiries",
-        "body": "Qualified estimate requests, booked site visits, and accepted installation or repair jobs."
+        "title": "Strengthen local trust with real evidence",
+        "body": "Review the eligible Business Profile, actual service area, customer reviews, and project photographs. Use genuine material and job examples; do not imply that a profile or page can overcome distance or guarantee a map position."
+      },
+      {
+        "title": "Build pages only where the business can add value",
+        "body": "Create material, service, or location pages when the contractor offers that work and can provide distinct details, project evidence, or local information. Avoid thin city pages and repeated material pages."
       }
     ],
     "faqs": [
@@ -745,15 +750,23 @@ export const LOCAL_NICHES: Niche[] = [
       },
       {
         "q": "Should every fence material have its own page?",
-        "a": "Only when the contractor offers it and can give a useful, distinct explanation supported by accurate service details and project evidence. A short material mention can remain on the main fencing page. Thin pages that repeat the same text do not help a homeowner choose."
+        "a": "Only when the contractor offers that material and can provide a useful, distinct explanation supported by accurate service details and project evidence. Wood, vinyl, chain link, and aluminum may deserve separate pages when the business has enough real information for each; a short material mention can stay on the main fencing page."
+      },
+      {
+        "q": "What should a fence contractor review for Google Maps visibility?",
+        "a": "Start with Business Profile eligibility, the most accurate primary category, real services, service areas, hours, contact details, and genuine job photographs and reviews. Check that the website supports the same business information. Local results also depend on relevance, distance, and prominence, so no consultant can promise a map-pack position."
+      },
+      {
+        "q": "Should a fence company create a page for every city it serves?",
+        "a": "Not automatically. A location page should help a customer understand genuine coverage and include useful local details, such as relevant completed work or verified service information. Replacing one city name with another is not a useful reason to publish dozens of near-identical pages."
       },
       {
         "q": "What project evidence should a fencing page include?",
-        "a": "Genuine photographs with accurate descriptions, the material and work completed, relevant site considerations supplied by the contractor, and the actual estimate process. I identify missing evidence in the brief; your team confirms what can be published."
+        "a": "Use genuine photographs with accurate descriptions, the material and work completed, relevant site considerations supplied by the contractor, and the actual estimate process. The brief identifies missing evidence; the business confirms what can be published."
       },
       {
         "q": "Can you improve the quality of fence estimate requests?",
-        "a": "The review checks whether installation, repair, material, project type, and operating-area information are clear before a visitor contacts you. We agree a qualification definition and review unique projects, booked site visits, and accepted estimates where records are available. Results depend on demand, competition, the offer, and implementation."
+        "a": "The review checks whether installation, repair, material, project type, and operating-area information are clear before a visitor contacts the business. We agree a qualification definition and review unique projects, booked site visits, estimates, and accepted jobs where records are available. Results depend on demand, competition, the offer, and implementation."
       }
     ],
     "keywords": [
@@ -763,7 +776,9 @@ export const LOCAL_NICHES: Niche[] = [
       }
     ],
     "focusKeywords": [
-      "seo for fence contractors"
+      "seo for fence contractors",
+      "fence company seo",
+      "fence contractor seo services"
     ],
     "relatedCities": [
       "houston"
@@ -771,11 +786,11 @@ export const LOCAL_NICHES: Niche[] = [
     "relatedInsight": "local-entity-seo-ai-search",
     "relatedCaseStudyPath": "/case-studies/local-seo-systems",
     "relatedCaseStudyName": "General local lead-generation portfolio",
-    "example": "Separate material explanations from installation and repair quote routes. Show genuine project photographs, actual coverage, and the site-visit/estimate process.",
-    "measurement": "Qualified estimate requests, booked site visits, and accepted installation or repair jobs.",
-    "limitations": "Do not invent material prices, permit rules, local projects, or fencing outcomes from a mixed-industry portfolio.",
-    "metaTitle": "Fence Contractor SEO: Local Search & Estimate Requests",
-    "metaDescription": "SEO for fence contractors covering material and service pages, genuine project evidence, repair inquiries, and qualified estimate tracking. See sample deliverables."
+    "example": "Map searches for fence installation, material comparisons, repairs, gates, and commercial work to the right page and estimate route. Use real project evidence and the contractor's actual coverage.",
+    "measurement": "Qualified estimate requests, booked site visits, estimates issued, and accepted installation or repair jobs.",
+    "limitations": "Do not invent material prices, permit rules, local projects, service coverage, or fencing outcomes from a mixed-industry portfolio.",
+    "metaTitle": "Fence Contractor SEO: Local Visibility & Estimates",
+    "metaDescription": "SEO for fence contractors: Google Business Profile review, service and material pages, real project evidence, estimate paths, and qualified-lead measurement."
   }
 ];
 export function getNicheBySlug(slug: string) { return LOCAL_NICHES.find(n => n.slug === slug); }
