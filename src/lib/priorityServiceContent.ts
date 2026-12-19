@@ -104,17 +104,19 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
   },
   {
     slug: 'seo-for-orthodontists',
-    journeyTitle: 'Make the route from treatment research to consultation clear',
+    journeyTitle: 'Connect orthodontic searches to the right practice and consultation',
     journeys: [
-      { search: 'orthodontist [city]', destination: 'Practice and location information with the orthodontist’s credentials and actual appointment route.', nextStep: 'A consultation request at the correct practice.' },
-      { search: 'braces consultation [city]', destination: 'A practice-approved braces page explaining the consultation process.', nextStep: 'A relevant braces consultation inquiry.' },
-      { search: 'clear aligner consultation [city]', destination: 'A clear-aligner page that separates general information from individual clinical assessment.', nextStep: 'An assessment request without a suitability promise.' },
-      { search: 'orthodontic payment options', destination: 'A practice-approved explanation of available payment information and its conditions.', nextStep: 'An informed conversation with the practice team.' },
+      { search: 'orthodontist [city]', destination: 'A location page with the correct office details, clinician information, accepted services, and a working consultation route.', nextStep: 'A consultation request for the relevant office.' },
+      { search: 'braces for children or teens [city]', destination: 'A practice-approved page explaining the age groups and consultation process the practice actually serves.', nextStep: 'A parent or guardian contacts the practice with a relevant question.' },
+      { search: 'adult braces or clear aligners [city]', destination: 'A treatment page that answers adult-patient questions and explains how an individual assessment is arranged.', nextStep: 'An adult consultation inquiry without a suitability promise.' },
+      { search: 'early orthodontic evaluation [city]', destination: 'An approved information page explaining whether and how the practice offers early evaluations.', nextStep: 'A parent requests an assessment from the practice.' },
+      { search: 'braces cost, insurance, or payment options', destination: 'Practice-approved cost and payment information with clear conditions, linked to the consultation process.', nextStep: 'An informed question to the practice team.' },
+      { search: 'orthodontist reviews or referred practice name', destination: 'Accurate practice, clinician, location, review, and referral information that helps a family verify the practice.', nextStep: 'A prospective patient reaches the correct office or booking route.' },
     ],
     packages: [
-      { title: 'Practice and treatment-page review', detail: 'Review practice locations, clinician information, treatment-page purposes, consultation routes, and Business Profile details. Distinguish orthodontic consultations from unrelated general-dentistry inquiries.' },
-      { title: 'Consultation-focused content briefs', detail: 'Prepare outlines for the services actually offered, identify missing patient questions, and connect approved clinician, location, and payment information. The practice approves clinical and financial statements.' },
-      { title: 'Booking-quality measurement', detail: 'Agree how aggregate consultation requests, confirmed bookings, and attended appointments can be reviewed. Keep appointment outcomes separate from rankings and avoid putting patient health information into analytics events.' },
+      { title: 'Practice, location, and local-search review', detail: 'Review each real office, Business Profile eligibility and information, clinician details, service coverage, reviews, and contact routes. Check that location pages reflect actual staffed or customer-facing offices and that each profile points to the correct page.' },
+      { title: 'Treatment and audience page architecture', detail: 'Map parent, teen, and adult questions to the treatments the practice actually offers. Assess whether braces, clear aligners, early evaluation, retainers, cost, and payment topics need separate pages or can be answered clearly together. Build briefs with practice-approved clinical and financial facts, internal links, and consultation actions.' },
+      { title: 'Consultation and booking-quality measurement', detail: 'Define aggregate consultation requests, relevant inquiries, confirmed bookings, and attended appointments. Separate general questions, cancellations, and repeat contacts; keep patient names, health details, and treatment information out of analytics events.' },
     ],
     publicExample: {
       business: 'Diamond Braces',
@@ -124,27 +126,26 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
         { label: 'Payment-information page', url: 'https://www.diamondbraces.com/pages/dental-financing' },
       ],
       observations: [
-        { observed: 'The practice publishes a dedicated clear-aligner treatment page.', application: 'Keep a treatment explanation focused on the patient’s question and connect it to a relevant consultation route.' },
-        { observed: 'Virtual consultations have their own explanation and route.', application: 'If the practice offers different consultation modes, describe the actual options rather than promising a service it does not provide.' },
-        { observed: 'Payment information is available on a separate page.', application: 'Link approved cost and payment explanations where they help the consultation decision. Keep eligibility conditions under the practice’s control.' },
+        { observed: 'The public site separates clear-aligner treatment information from the virtual consultation route.', application: 'Keep treatment education and appointment conversion connected but give each page one clear purpose. Confirm that the practice offers the consultation mode before describing it.' },
+        { observed: 'The site publishes payment information separately from treatment information.', application: 'Answer cost and payment questions with practice-approved terms, eligibility conditions, and links to the relevant consultation route. Do not invent fees, insurance acceptance, or financing.' },
+        { observed: 'The service architecture gives prospective patients a route from treatment research to an appointment inquiry.', application: 'Review the full path on mobile: treatment page, office selection, contact action, form completion, and confirmation. Test that inquiries reach the correct team.' },
       ],
     },
     brief: {
-      title: 'Clear-aligner consultation page brief',
+      title: 'Adult clear-aligner consultation page brief',
       path: '/treatments/clear-aligner-consultation',
-      task: 'Explain the practice’s consultation process and help a prospective patient reach the right team for an individual assessment.',
-      headings: ['Clear-aligner consultations at the practice', 'What the consultation involves', 'The treating orthodontist and practice location', 'Approved payment information and conditions', 'Request a consultation'],
-      evidence: ['Practice-approved clinician names and qualifications', 'Accurate location, hours, and appointment process', 'Approved treatment, payment, image, and consent information'],
-      acceptance: ['The page describes the practice’s actual service and assessment process.', 'No individual treatment suitability or outcome is promised.', 'The inquiry route works without exposing health information in analytics.'],
+      task: 'Help an adult researching clear aligners understand what the practice offers and how to request an individual consultation at the right office.',
+      headings: ['Clear-aligner consultations at this practice', 'What the consultation involves', 'Questions to discuss with the orthodontist', 'Practice location and clinician information', 'Approved cost and payment information', 'Request a consultation'],
+      evidence: ['Practice-approved clinician names and qualifications', 'Accurate office address, hours, accessibility, and booking process', 'Approved treatment descriptions, payment terms, images, and consent records'],
+      acceptance: ['The page describes only services and consultation options the practice confirms.', 'No individual suitability, treatment duration, or clinical outcome is promised.', 'Cost, insurance, and payment statements include practice-approved conditions.', 'The mobile inquiry route works and does not send health details into analytics.'],
     },
     measurement: [
-      { stage: 'Consultation request', record: 'A successful appointment inquiry through a confirmed contact route.', meaning: 'Interest, not yet a booked appointment.' },
-      { stage: 'Relevant consultation', record: 'An inquiry matched to the treatment inquiry and the practice location.', meaning: 'A request the team can review.' },
-      { stage: 'Consultation booked', record: 'A confirmed booking from aggregate scheduling records.', meaning: 'A scheduled appointment.' },
-      { stage: 'Consultation attended', record: 'An aggregate attendance count supplied by the practice where available.', meaning: 'A completed appointment, not a treatment-outcome claim.' },
+      { stage: 'Consultation inquiry', record: 'A successful booking-form submission or a call recorded as an appointment inquiry.', meaning: 'An initial expression of interest, not a confirmed appointment.' },
+      { stage: 'Relevant inquiry', record: 'An aggregate inquiry matched to an offered treatment and the appropriate office.', meaning: 'A request the practice team can review.' },
+      { stage: 'Consultation booked', record: 'A confirmed appointment count from aggregate scheduling records.', meaning: 'A scheduled visit, not an attended consultation.' },
+      { stage: 'Consultation attended', record: 'An aggregate attendance count supplied by the practice.', meaning: 'A completed appointment; not a treatment-start or clinical-outcome claim.' },
     ],
-    measurementNote: 'Use aggregate appointment counts and a consistent reporting period. The practice retains clinical records; reporting should distinguish consultations from general questions, cancellations, and repeat contacts.',
-  },
+    measurementNote: 'Agree definitions and reporting periods with the practice. Report aggregate counts only, distinguish booked from attended consultations, and do not pass patient identifiers, symptoms, treatment interests, or clinical details to advertising or analytics platforms.'
 ];
 
 export function getPriorityServiceContent(slug: string) {
