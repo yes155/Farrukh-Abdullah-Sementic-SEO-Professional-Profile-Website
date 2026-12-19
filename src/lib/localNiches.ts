@@ -607,7 +607,7 @@ export const LOCAL_NICHES: Niche[] = [
     "schemaType": "Dentist",
     "eyebrow": "Local SEO consulting",
     "headline": "SEO for Orthodontists",
-    "intro": "SEO for orthodontists should connect local practice discovery and treatment research to a clear consultation route. I review each real office, clinician and treatment information, parent and adult search journeys, and how appointment inquiries become confirmed bookings.");
+    "intro": "SEO for orthodontists should connect local practice discovery and treatment research to a clear consultation route. I review each real office, clinician and treatment information, parent and adult search journeys, and how appointment inquiries become confirmed bookings.",
     "deliverables": [
       "Orthodontic local SEO and Google Business Profile review for actual practice locations",
       "Treatment-page and patient-journey architecture for services the practice offers",
