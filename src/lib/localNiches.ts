@@ -189,7 +189,7 @@ export const LOCAL_NICHES: Niche[] = [
     "example":"Map searches for urgent exterminator help, termite inspections, bed bug treatment, rodent control, and recurring commercial prevention to the right page and contact route. Keep the plan limited to services the operator actually offers.",
     "measurement":"Qualified calls, booked inspections, completed treatments, and recurring service agreements, separated by service line and attributed to the original landing page where records permit.",
     "limitations":"The pest control operator must verify service availability, licensing, insurance, product details, treatment instructions, and safety claims. Do not promise rankings, same-day dispatch, pest elimination, or service in unconfirmed locations.",
-    "metaTitle":"Pest Control SEO Services | SEO for Pest Control Companies","metaDescription":"Pest control SEO for local visibility and qualified jobs. Plan pest-specific pages, Google Business Profile improvements, service areas, seasonal content, and lead tracking."
+    "metaTitle":"Pest Control SEO Services | SEO for Pest Control Companies","metaDescription":"Pest control SEO for local visibility and qualified leads. Improve pest-specific pages, Google Business Profile, service areas, and lead tracking."
   },
   {
     "slug": "seo-for-roofers",
