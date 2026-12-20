@@ -168,57 +168,28 @@ export const LOCAL_NICHES: Niche[] = [
     "limitations": "Keep service menus and availability accurate; confirm image and customer-story permission."
   },
   {
-    "slug": "seo-for-pest-control",
-    "industry": "Pest Control Companies",
-    "singular": "Pest-Control Business",
-    "schemaType": "HomeAndConstructionBusiness",
-    "eyebrow": "Local SEO consulting",
-    "headline": "SEO for Pest Control Companies",
-    "intro": "A one-off pest problem and a recurring maintenance contract have different buyer questions. I review the website, business profile, and contact journey, then agree the work needed for the actual market.",
-    "deliverables": [
-      "Service and intent map for pest identification inquiries, treatment services, ongoing plans",
-      "Accurate business/profile and service-coverage review",
-      "Page briefs, useful internal links, and implementation responsibilities",
-      "Qualified inspection requests and accepted treatment plans."
+    "slug":"seo-for-pest-control","industry":"Pest Control Companies","singular":"Pest-Control Business","schemaType":"HomeAndConstructionBusiness","eyebrow":"Local SEO consulting","headline":"SEO for Pest Control Companies",
+    "intro":"A homeowner looking for help with ants or rodents has a different need from a property manager comparing a recurring prevention contract. I help pest control businesses connect pest-specific searches, accurate service information, local visibility, and qualified inspection enquiries.",
+    "deliverables":["Search-intent map for urgent callouts, pest-specific treatments, inspections, and recurring plans","Google Business Profile, service-area, trust-information, and contact-route review","Page briefs for residential, commercial, seasonal, and multi-location services where the business genuinely offers them","Measurement for qualified calls, inspection requests, booked treatments, and recurring agreements"],
+    "strategies":[
+      {"title":"Separate the pest and service journeys","body":"Map high-intent searches such as exterminator, termite inspection, bed bug treatment, rodent control, and mosquito services to the most useful existing or proposed page. Create a distinct page only when the business offers the service and can provide meaningful details beyond a swapped pest name."},
+      {"title":"Make local trust and service coverage verifiable","body":"Review the actual operating area, Business Profile eligibility, service categories, hours, reviews, contact paths, and genuine business credentials. Have the operator approve licensing, insurance, treatment, product, and safety statements for each market; do not publish blanket guarantees."},
+      {"title":"Plan around seasonality and recurring work","body":"Use the operator's service mix and local demand records to plan seasonal content ahead of relevant booking periods. Distinguish one-time inspections and treatments from recurring residential plans, commercial contracts, and property-management work."},
+      {"title":"Measure qualified jobs, not just calls","body":"Separate raw calls and form submissions from service-area fit, inspection bookings, accepted treatment work, and recurring agreements. Connect landing pages to CRM or job-management records when the business can provide reliable attribution."}
     ],
-    "strategies": [
-      {
-        "title": "Plan around the buying decision",
-        "body": "Group pages by services actually offered, describe inspection and quote processes, and verify seasonal claims before using them."
-      },
-      {
-        "title": "Measure relevant inquiries",
-        "body": "Qualified inspection requests and accepted treatment plans."
-      }
+    "faqs":[
+      {"q":"What makes SEO for pest control companies different?","a":"Customers often search by the pest, the urgency, and the property type. A termite inspection, a bed bug enquiry, and a commercial prevention contract can need different explanations and contact routes. The page plan should reflect the operator's actual services and capacity."},
+      {"q":"Should every pest have its own service page?","a":"Only when the business genuinely provides that service and can answer pest-specific questions with useful, accurate information. Close variants can be handled on one well-organized page; thin pages that only replace the pest name add little value."},
+      {"q":"How does local SEO support pest control businesses?","a":"The review covers Business Profile eligibility and accuracy, real service coverage, customer reviews, local business information, and useful service pages. Local results also depend on relevance, distance, and prominence, so no page or profile change guarantees a map position."},
+      {"q":"How do you handle treatment and safety claims?","a":"The business must approve statements about applicator credentials, products, treatment methods, re-entry guidance, warranties, and safety. Claims should match current product documentation and applicable local requirements rather than using generic assurances."},
+      {"q":"What does the initial review produce?","a":"A prioritized list of observed problems, recommended changes, required access, and an implementation scope. Rankings, call volume, and lead outcomes are not guaranteed."}
     ],
-    "faqs": [
-      {
-        "q": "What makes SEO for pest control companies different?",
-        "a": "A one-off pest problem and a recurring maintenance contract have different buyer questions. Operational and product claims must be supplied by the licensed business; avoid unsupported safety assurances."
-      },
-      {
-        "q": "What does the initial review produce?",
-        "a": "A prioritized list of observed problems, recommended changes, required access, and a scope for implementation. Ranking and lead-volume outcomes are not guaranteed."
-      }
-    ],
-    "keywords": [
-      {
-        "question": "How is the work scoped and priced?",
-        "answer": "The proposal defines the pages, profiles, measurement, implementation responsibilities, and fees. It follows a review of the actual website and business rather than a universal monthly price."
-      }
-    ],
-    "focusKeywords": [
-      "seo for pest control companies"
-    ],
-    "relatedCities": [
-      "phoenix"
-    ],
-    "relatedInsight": "us-cities-local-seo-opportunity",
-    "relatedCaseStudyPath": "/case-studies/local-seo-systems",
-    "relatedCaseStudyName": "General local lead-generation portfolio",
-    "example": "Group pages by services actually offered, describe inspection and quote processes, and verify seasonal claims before using them.",
-    "measurement": "Qualified inspection requests and accepted treatment plans.",
-    "limitations": "Operational and product claims must be supplied by the licensed business; avoid unsupported safety assurances."
+    "keywords":[{"question":"How is pest control SEO scoped and priced?","answer":"The proposal defines the services, locations, pages, profile work, measurement, implementation responsibilities, and fees after reviewing the actual website and operating model. There is no universal monthly price that fits every pest control company."}],
+    "focusKeywords":["pest control SEO","SEO for pest control companies","pest control marketing SEO"],"relatedCities":["phoenix"],"relatedInsight":"local-entity-seo-ai-search","relatedCaseStudyPath":"/case-studies/local-seo-systems","relatedCaseStudyName":"Local lead-generation portfolio",
+    "example":"Map searches for urgent exterminator help, termite inspections, bed bug treatment, rodent control, and recurring commercial prevention to the right page and contact route. Keep the plan limited to services the operator actually offers.",
+    "measurement":"Qualified calls, booked inspections, completed treatments, and recurring service agreements, separated by service line and attributed to the original landing page where records permit.",
+    "limitations":"The pest control operator must verify service availability, licensing, insurance, product details, treatment instructions, and safety claims. Do not promise rankings, same-day dispatch, pest elimination, or service in unconfirmed locations.",
+    "metaTitle":"Pest Control SEO Services | SEO for Pest Control Companies","metaDescription":"Pest control SEO for local visibility and qualified jobs. Plan pest-specific pages, Google Business Profile improvements, service areas, seasonal content, and lead tracking."
   },
   {
     "slug": "seo-for-roofers",
