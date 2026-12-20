@@ -93,6 +93,7 @@ def run(base):
   '/services/seo-for-orthodontists':('Diamond Braces','Clear-aligner consultation page brief','https://www.diamondbraces.com/pages/free-virtual-consultation','/treatments/clear-aligner-consultation'),
   '/services/seo-for-landscapers':('U.S. Lawns','Commercial landscape maintenance page brief','https://uslawns.com/services/','/services/commercial-landscape-maintenance'),
   '/services/seo-for-real-estate-agents':('Tahwal Digital','Neighborhood real estate service page brief','https://tahwal-digital.com/seo-services/real-estate/','/markets/neighborhood-property-guidance'),
+  '/services/seo-for-pest-control':('Pesty Marketing','Pest-specific service page brief','https://pestymarketing.com/services/seo-service/','/services/termite-inspection'),
  }
  for path,(business,brief,source,example_url) in priority.items():
   p=results[path];text=' '.join(' '.join(p.dom_text).split());headings=[text for _,text in p.headings]
@@ -140,6 +141,18 @@ def run(base):
  assert 'listing' in realestate_text and 'canonical' in realestate_text and 'filters' in realestate_text,'Missing listing architecture and indexation controls'
  assert 'qualified enquiry' in realestate_text and 'completed transactions' in realestate_text,'Missing lead-quality measurement'
  assert 'large listing portals' in realestate_text,'Missing realistic portal competition distinction'
+ pest=results['/services/seo-for-pest-control']
+ pest_headings={heading for _,heading in pest.headings}
+ pest_text=' '.join(' '.join(pest.dom_text).split()).lower()
+ assert '2026-12-20' in pest.times,'Pest control page visible revision date differs from sitemap'
+ assert 'Map pest searches to the right treatment and inspection path' in pest_headings,'Missing pest-specific search journeys'
+ for intent in ['termite','bed bug','rodent','commercial','recurring']:
+  assert intent in pest_text,('Missing pest control customer intent',intent)
+ assert 'business-approved' in pest_text and 'safety' in pest_text,'Missing operator verification for treatment and safety claims'
+ assert 'qualified inspection' in pest_text and 'recurring agreement' in pest_text,'Missing qualified job and contract measurement'
+ assert 'thin pages' in pest_text and 'distance' in pest_text,'Missing page quality and local ranking guardrails'
+ assert any(href=='https://pestymarketing.com/services/seo-service/' and main for href,main in pest.links),'Missing Pesty Marketing public source'
+
  assert '2026-10-19' in results['/services/seo-for-dentists'].times,'Unchanged service revision date was advanced'
  landscaper=results['/services/seo-for-landscapers']
  landscaper_headings={heading for _,heading in landscaper.headings}
@@ -224,6 +237,6 @@ def run(base):
   except urllib.error.HTTPError as e:
    assert e.code in (301,308),(old,e.code)
    assert urllib.parse.urlparse(e.headers['Location']).path==new,(old,e.headers['Location'])
- print(json.dumps({'pages':len(paths),'articles':len(articles),'case_studies':len(cases),'workbook_evidence_and_links':'passed','public_work_sources_and_author_relationships':'2/2 pages','identity_graph_head_and_deduplication':f'{len(paths)}/{len(paths)}','ai_navigation_and_observation_template':'passed','crawler_policy_and_user_agent_responses':'3/3','faq_and_fragment_checks':'passed','priority_service_walkthroughs':'4/4','electrician_sections_and_revision_dates':'passed','primary_sources':'20/20','article_schema':'20/20','missing_routes':'3 paths × 2 user agents return 404','redirects':2,'status':'passed'},indent=2))
+ print(json.dumps({'pages':len(paths),'articles':len(articles),'case_studies':len(cases),'workbook_evidence_and_links':'passed','public_work_sources_and_author_relationships':'2/2 pages','identity_graph_head_and_deduplication':f'{len(paths)}/{len(paths)}','ai_navigation_and_observation_template':'passed','crawler_policy_and_user_agent_responses':'3/3','faq_and_fragment_checks':'passed','priority_service_walkthroughs':'6/6','electrician_sections_and_revision_dates':'passed','primary_sources':'20/20','article_schema':'20/20','missing_routes':'3 paths × 2 user agents return 404','redirects':2,'status':'passed'},indent=2))
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--base-url',default='http://127.0.0.1:4317');run(parser.parse_args().base_url.rstrip('/'))

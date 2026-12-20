@@ -157,6 +157,55 @@ export const PRIORITY_SERVICE_CONTENT: PriorityServiceContent[] = [
     measurementNote: 'Deduplicate repeat enquiries about the same person and property. Report buyers, sellers, rentals, commercial enquiries, and management leads separately. Distinguish listing engagement and booked viewings from accepted instructions and completed transactions.',
   },
   {
+    slug: 'seo-for-pest-control',
+    journeyTitle: 'Map pest searches to the right treatment and inspection path',
+    journeys: [
+      { search: 'exterminator or pest control [city]', destination: 'A local service page explaining actual coverage, contact route, inspection process, and accepted pest services.', nextStep: 'A call or request checked against service coverage and availability.' },
+      { search: 'termite inspection or termite treatment [city]', destination: 'A termite-specific page describing the inspection or treatment service offered, assessment process, and how a property owner requests help.', nextStep: 'A qualified termite inspection or treatment enquiry.' },
+      { search: 'bed bug treatment [city]', destination: 'A bed bug service page with operator-approved service information, preparation details, and a clear consultation or booking route.', nextStep: 'A relevant enquiry for the service and property type.' },
+      { search: 'rodent control or mice removal [city]', destination: 'A rodent-control page explaining the business’s actual inspection, exclusion, or treatment scope without promising a universal outcome.', nextStep: 'An inspection request matched to the company’s service area.' },
+      { search: 'commercial pest control [city]', destination: 'A commercial page for property types and contract work the operator accepts, with a site-assessment and proposal route.', nextStep: 'A qualified facilities, property-management, or business enquiry.' },
+      { search: 'recurring pest prevention or mosquito control [city]', destination: 'A recurring or seasonal service page explaining actual plan options, local availability, and renewal or quote process.', nextStep: 'A request for an appropriate recurring or seasonal plan.' },
+    ],
+    packages: [
+      { title: 'Pest, service, and customer-intent map', detail: 'Separate urgent callouts, pest-specific inspections and treatments, recurring residential plans, commercial prevention, and seasonal services where offered. Map each customer task to a useful page; do not publish a page for every pest-name variation without original service information.' },
+      { title: 'Local visibility and operational trust', detail: 'Review Business Profile eligibility and accuracy, genuine operating areas, categories, hours, reviews, mobile contact routes, and business-approved credentials. Keep availability, licensing, product, treatment, and safety statements tied to current operator documentation and applicable local requirements.' },
+      { title: 'Seasonal and commercial content planning', detail: 'Build a content calendar from the company’s actual service mix and local demand records. Give property managers and commercial buyers a distinct path for property assessments, service scope, reporting, and recurring proposals when available.' },
+      { title: 'Qualified-job and contract measurement', detail: 'Track calls and forms separately from qualified inspections, booked treatments, completed jobs, and recurring agreements. Connect landing pages to CRM or job-management records where reliable attribution is available; do not equate raw call volume with revenue.' },
+    ],
+    publicExample: {
+      business: 'Pesty Marketing',
+      sources: [
+        { label: 'Pesty Marketing pest control SEO service', url: 'https://pestymarketing.com/services/seo-service/' },
+        { label: 'Savo Group pest control SEO agency page', url: 'https://savogroup.com/seo-services/pest-control/' },
+        { label: 'SERPWARS pest control SEO services', url: 'https://serpwars.com/pest-control-seo/' },
+        { label: 'Pest Control SEO specialist agency', url: 'https://pestcontrolseos.com/' },
+        { label: 'Google guidance on improving local ranking', url: 'https://support.google.com/business/answer/7091?hl=en' },
+      ],
+      observations: [
+        { observed: 'Pesty Marketing leads with pest-industry specialization, a defined client-fit threshold, a city-exclusivity policy, and a published customer case study with traffic and lead figures.', application: 'Demonstrate industry understanding through pest-specific journeys and an independent walkthrough. Do not copy exclusivity promises, revenue thresholds, or performance figures that are not part of the consultant’s actual offer.' },
+        { observed: 'Savo Group presents a market-specific plan, competitor review, proposed page and profile work, and a clear next step before quoting.', application: 'Explain what an initial review produces: market observations, priority pages, profile and technical work, implementation order, and a scoped proposal rather than a generic promise to rank.' },
+        { observed: 'SERPWARS groups technical SEO, on-page work, off-page visibility, keyword research, conversion tracking, and ongoing reporting into its pest-control offer.', application: 'Show how technical access, service-page relevance, local visibility, and inquiry measurement fit together instead of listing disconnected deliverables.' },
+        { observed: 'Pest Control SEO positions itself as a specialist provider for one trade and emphasizes call attribution and client ownership of website and marketing accounts.', application: 'Address operator concerns about qualified calls, reporting, account access, and ownership clearly. Do not claim niche exclusivity or guaranteed call growth.' },
+        { observed: 'Google explains local results in terms of relevance, distance, and prominence; profile completeness alone does not guarantee a particular position.', application: 'Review accurate business details, categories, service coverage, and genuine prominence signals. Do not suggest adding city names or creating doorway pages can overcome distance.' },
+      ],
+    },
+    brief: {
+      title: 'Pest-specific service page brief', path: '/services/termite-inspection',
+      task: 'Help a property owner understand the termite inspection service the operator actually provides, what information is needed to assess the property, how the inspection request is handled, and the next step.',
+      headings: ['Termite inspection service and property types accepted','Inspection scope and what the operator checks','Service area and appointment request process','What information or access the property owner should confirm','Treatment options only where the operator offers and approves them','Relevant credentials and business-approved product or safety information','Request an inspection or speak with the service team'],
+      evidence: ['Operator-confirmed inspection scope, property types, and actual service area','Current business credentials and required licensing documentation for the market','Approved product labels, treatment statements, and safety information where relevant','Genuine service photographs and examples with permission','Working call and form tracking connected to qualified inspection records where available'],
+      acceptance: ['The page describes an inspection service the operator actually offers.','It distinguishes inspection, treatment, prevention, and recurring plans where those are separate services.','Credentials, product information, safety statements, and service coverage are verified by the business.','The page does not promise eradication, a fixed treatment outcome, or unsupported response times.','The contact route records enough information for the operator to assess the enquiry.'],
+    },
+    measurement: [
+      { stage: 'Initial contact', record: 'Answered calls, call-back requests, and successful form submissions by landing page.', meaning: 'An interaction or raw enquiry, not yet a qualified job.' },
+      { stage: 'Qualified inspection', record: 'An enquiry matched to an offered service, property type, and actual operating area.', meaning: 'A request the operator can realistically assess.' },
+      { stage: 'Booked or completed treatment', record: 'Inspection appointments and completed work in the scheduling or job-management system.', meaning: 'A service delivery stage, distinct from a phone call or form.' },
+      { stage: 'Recurring agreement', record: 'Accepted prevention plans or commercial contracts linked to the originating enquiry where records permit.', meaning: 'A longer-term business outcome, not a ranking or traffic metric.' },
+    ],
+    measurementNote: 'Deduplicate repeat calls about the same property and pest issue. Report one-time inspections, treatment jobs, recurring residential plans, and commercial agreements separately. Compare qualified enquiries, booked work, completed jobs, and renewals over the same reporting period.',
+  },
+  {
     slug: 'seo-for-landscapers',
     journeyTitle: 'Connect landscaping searches to the right service and estimate path',
     journeys: [
